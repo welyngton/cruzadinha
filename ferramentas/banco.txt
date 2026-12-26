@@ -1,0 +1,1266 @@
+# palavra|tema|definição curta|dica (opcional)|artigo da Wikipédia usado na conferência (opcional)
+# temas: sig his art pop mus pol geo nat hum | idiomas: en es tu lu fr
+# minúscula = palavra portuguesa (conferida na lista Palavras_PT-BR); Maiúscula = nome próprio, símbolo ou sigla
+# ---- cola: palavras curtas
+ar|nat|Mistura gasosa que respiramos
+ar|sig|Jeito, aparência
+ás|sig|Carta do baralho que vale um
+ás|sig|Piloto muito hábil
+pá|sig|Ferramenta de cavar
+pé|nat|Fica no fim da perna
+fé|hum|Crença religiosa
+lá|sig|Naquele lugar
+lá|mus|Nota depois do sol
+mi|mus|Terceira nota musical
+ré|mus|Nota depois do dó
+ré|sig|Marcha para trás
+dó|mus|Primeira nota musical
+dó|sig|Pena, compaixão
+si|mus|Última nota da escala
+fá|mus|Nota entre mi e sol
+ir|sig|Contrário de vir
+ir|sig|Partir
+eu|sig|Primeira pessoa do singular
+eu|hum|O sujeito que fala de si|Também é o título do único livro de Augusto dos Anjos.
+tu|sig|Segunda pessoa do singular
+os|sig|Artigo masculino plural
+as|sig|Artigo feminino plural
+um|sig|O primeiro número natural positivo
+um|sig|Artigo indefinido
+no|sig|Em + o
+na|sig|Em + a
+da|sig|De + a
+do|sig|De + o
+ao|sig|A + o
+em|sig|Dentro de
+ou|sig|Isto (?) aquilo|Conjunção que indica alternativa. "Ou isto ou aquilo" é livro de Cecília Meireles.
+se|sig|Conjunção que indica condição
+só|sig|Sozinho, sem companhia
+só|sig|Somente
+nó|sig|Laço apertado
+nó|geo|Medida de velocidade dos navios|Equivale a uma milha náutica por hora, cerca de 1,85 km/h.|Nó_(unidade)
+pó|sig|Poeira
+vó|sig|Mãe da mãe, com carinho
+ló|sig|Pão de (?), bolo fofo
+oi|sig|Saudação informal
+ai|sig|Grito de dor
+ui|sig|Interjeição de susto ou dor
+eh|sig|Interjeição de ânimo
+ah|sig|Interjeição de admiração
+oh|sig|Interjeição de espanto
+uh|sig|Som de vaia
+vi|sig|Enxerguei
+li|sig|Percorri um texto com os olhos
+ri|sig|Achei graça
+ia|sig|Costumava ir
+IA|nat|Inteligência artificial (sigla)|É a tecnologia por trás dos assistentes que conversam.
+dá|sig|Entrega de graça
+vê|sig|Enxerga
+lê|sig|Decifra um texto
+má|sig|Feminino de mau
+nu|art|Sem roupa; gênero de pintura
+cá|sig|Neste lugar
+lã|sig|Pelo da ovelha
+rã|nat|Anfíbio que salta
+vã|sig|Inútil, sem efeito (fem.)
+fã|pop|Admirador de um artista
+fã|mus|Quem não perde um show do ídolo
+SP|geo|Estado de Campinas (sigla)
+RJ|geo|Estado de Niterói (sigla)
+AC|geo|Estado de Chico Mendes (sigla)|Fica no extremo oeste do Brasil. Capital: Rio Branco.
+AL|geo|Estado de Maceió (sigla)
+AM|geo|Estado de Manaus (sigla)
+AP|geo|Estado de Macapá (sigla)
+BA|geo|Estado de Salvador (sigla)
+CE|geo|Estado de Fortaleza (sigla)
+ES|geo|Estado de Vitória (sigla)
+GO|geo|Estado de Goiânia (sigla)
+MA|geo|Estado de São Luís (sigla)
+MG|geo|Estado de Ouro Preto (sigla)
+MS|geo|Estado de Bonito (sigla)|A capital desse estado é Campo Grande.
+MT|geo|Estado de Cuiabá (sigla)
+PA|geo|Estado de Belém (sigla)
+PB|geo|Estado de João Pessoa (sigla)
+PE|geo|Estado de Olinda (sigla)
+PI|geo|Estado de Teresina (sigla)
+PR|geo|Estado de Curitiba (sigla)
+RN|geo|Estado de Natal (sigla)
+RO|geo|Estado de Porto Velho (sigla)
+RR|geo|Estado de Boa Vista (sigla)
+RS|geo|Estado de Gramado (sigla)
+SC|geo|Estado de Blumenau (sigla)
+SE|geo|Estado de Aracaju (sigla)
+TO|geo|Estado de Palmas (sigla)
+pi|nat|3,14 em matemática|É uma letra grega: a razão entre a circunferência e o diâmetro.
+He|nat|Hélio (símbolo)
+Na|nat|Sódio (símbolo)|Vem do latim natrium.
+Au|nat|Ouro (símbolo)|Vem do latim aurum.
+Ag|nat|Prata (símbolo)|Vem do latim argentum.
+Fe|nat|Ferro (símbolo)
+Ca|nat|Cálcio (símbolo)
+Ne|nat|Neônio (símbolo)
+Li|nat|Lítio (símbolo)
+Al|nat|Alumínio (símbolo)
+Ra|nat|Rádio, o elemento (símbolo)|Elemento descoberto pelo casal Curie.
+Ra|his|Deus egípcio do Sol|Também aparece escrito com acento. Tinha cabeça de falcão.
+Io|nat|Lua vulcânica de Júpiter|Duas letras: uma das quatro luas vistas por Galileu.|Io_(satélite)
+TV|pop|Aparelho das novelas (sigla)
+DJ|mus|Comanda a pista de dança (sigla)
+CD|mus|Disco lido a laser (sigla)
+LP|mus|Disco de vinil (sigla)
+EP|mus|Disco menor que o álbum (sigla)
+ET|pop|Alien de Spielberg que quer ligar para casa|O filme é de 1982. São só as iniciais de extraterrestre.
+PM|pol|Polícia estadual fardada (sigla)
+UE|pol|Bloco do euro (sigla)|Reúne países como França, Alemanha e Portugal.
+EU|en|União Europeia, em inglês (sigla)|São as iniciais de European Union.
+# ---- 3 letras
+asa|nat|Membro de voar
+asa|sig|Parte por onde se pega a xícara
+ave|nat|Animal de penas
+ovo|nat|A galinha bota
+uva|nat|Fruta do vinho
+Eva|his|Mulher de Adão
+Eva|pop|Robô amada por WALL-E|No filme da Pixar, ela é branca e voa. Mesmo nome da mulher de Adão.
+Ana|sig|Nome igual de trás para frente
+Ana|his|(?) Bolena, esposa de Henrique VIII|Foi mãe da rainha Elizabeth I.
+Ivo|sig|(?) viu a uva
+Ada|nat|(?) Lovelace, pioneira da programação|Escreveu um algoritmo para a máquina de Babbage no século 19.|Ada_Lovelace
+ata|pol|Registro escrito de reunião
+ato|art|Cada divisão de uma peça teatral
+ato|sig|Ação
+amo|sig|Tenho amor
+amo|his|Senhor, patrão antigo
+ama|sig|Quer muito bem
+ama|his|(?) de leite, que amamentava filho alheio
+era|his|Longo período histórico
+era|sig|(?) uma vez...
+eco|nat|Repetição do som refletido
+Eco|art|Umberto (?), de "O Nome da Rosa"|Escritor italiano. O sobrenome é igual ao som que se repete.
+oca|tu|Casa indígena|Vem do tupi "oka".
+oco|sig|Vazio por dentro
+ora|sig|Reza
+oro|es|Ouro, em espanhol|Só muda uma letra em relação ao português.
+rio|geo|Corre para o mar
+rio|sig|Acho graça
+Rio|geo|Cidade do Cristo Redentor
+ria|sig|Achava graça
+mar|geo|Vermelho, Morto ou Mediterrâneo
+mar|geo|Grande massa de água salgada
+sol|nat|Estrela do nosso sistema
+sol|mus|Quinta nota musical
+lua|nat|Satélite da Terra
+lua|nat|Muda de fase no céu
+céu|nat|Onde brilham as estrelas
+sal|nat|Cloreto de sódio
+mel|nat|A abelha produz
+gás|nat|Estado físico do ar
+rei|his|Monarca
+rei|mus|Título de Roberto Carlos
+rei|his|Título de Dom João VI
+lei|pol|Norma aprovada no Congresso
+lei|his|(?) Áurea, de 1888
+voz|mus|Instrumento do cantor
+som|mus|O que o ouvido capta
+tom|mus|Altura de uma nota
+Tom|mus|(?) Jobim, de "Garota de Ipanema"
+Tom|pop|Gato que persegue Jerry
+Rui|his|(?) Barbosa, o Águia de Haia|Jurista baiano. Também se escreve com y.
+rap|mus|Estilo dos Racionais MC's
+pop|mus|Estilo de Madonna
+pop|art|(?) art, movimento de Andy Warhol
+axé|mus|Ritmo baiano de Daniela Mercury
+fim|sig|Término
+fio|sig|Linha fina
+tia|sig|Irmã da mãe
+tio|sig|Irmão do pai
+pai|sig|Genitor
+mãe|sig|Genitora
+avô|sig|Pai do pai
+avó|sig|Mãe da mãe
+neo|sig|Prefixo que significa "novo"|Aparece em neoliberal e neoclássico.
+Neo|pop|Herói de "Matrix"|É o personagem de Keanu Reeves. O nome significa "novo".
+Léa|pop|Atriz Seydoux, de "007"
+Lia|sig|Irmã de Raquel, na Bíblia
+lia|sig|Costumava ler
+ler|sig|Decifrar as letras
+ver|sig|Enxergar
+dar|sig|Doar
+ser|hum|(?) ou não ser, eis a questão
+ser|hum|Existir
+ter|sig|Possuir
+rir|sig|Dar gargalhada
+rua|geo|Via urbana
+nua|sig|Sem roupa (fem.)
+sua|sig|Que pertence a você (fem.)
+seu|sig|Que pertence a você
+tua|sig|Que é de ti
+teu|sig|Que é de ti (masc.)
+meu|sig|Que me pertence
+ela|sig|Pronome feminino
+ele|sig|Pronome masculino
+ali|sig|Naquele lugar
+Ali|his|Muhammad (?), lenda do boxe
+nós|sig|Eu e mais alguém
+vós|sig|Segunda pessoa do plural
+uma|sig|Artigo indefinido feminino
+uns|sig|Alguns
+por|sig|Preposição de "(?) exemplo"
+pôr|sig|O (?) do sol
+que|sig|O (?) é, o (?) é?
+não|sig|Negação
+sim|sig|Afirmação
+mas|sig|Porém
+mal|hum|Oposto do bem
+bem|hum|Oposto do mal
+mês|sig|Abril ou maio
+ano|nat|Uma volta da Terra ao redor do Sol
+dia|nat|Uma volta da Terra em torno de si
+Dia|his|O (?) D, desembarque na Normandia|Aconteceu em 6 de junho de 1944.|Desembarques_da_Normandia
+diz|sig|Fala
+faz|sig|Realiza
+paz|his|Fim da guerra
+paz|art|Guerra e (?), obra de Tolstói
+luz|nat|Viaja a 300 mil km por segundo
+cor|art|Azul ou amarelo
+cão|nat|Melhor amigo do homem
+pão|sig|Feito na padaria
+mão|nat|Tem cinco dedos
+chá|sig|Bebida das cinco na Inglaterra
+boa|nat|Gênero da jiboia|O nome científico da jiboia repete esta palavra: (?) constrictor.
+boi|nat|Marido da vaca
+boi|mus|Bumba meu (?), festa popular
+rim|nat|Órgão que filtra o sangue
+osso|nat|O fêmur é um
+íris|nat|Parte colorida do olho
+ira|hum|Um dos sete pecados capitais
+ira|sig|Raiva
+IRA|his|Exército Republicano Irlandês (sigla)|São as iniciais em inglês: Irish Republican Army.
+uni|sig|Prefixo que significa "um"
+usa|sig|Veste
+USA|en|Estados Unidos, em inglês (sigla)|United States of America.
+ONU|pol|Nações Unidas (sigla)|Foi fundada em 1945 e tem sede em Nova York.
+OMS|nat|Cuida da saúde no mundo (sigla)|Tem sede em Genebra e é ligada à ONU.
+SUS|pol|Saúde pública do Brasil (sigla)
+STF|pol|Corte máxima do Brasil (sigla)
+CPF|pol|Número do contribuinte (sigla)
+CLT|his|Leis do trabalho da Era Vargas (sigla)|O texto é de 1943 e trata de férias, jornada e salário.|Consolidação_das_Leis_do_Trabalho
+MPB|mus|Gênero de Elis e Chico (sigla)
+DNA|nat|Molécula da hereditariedade (sigla)|Tem forma de dupla hélice.
+URSS|his|País comunista extinto em 1991 (sigla)|Seu líder no fim foi Gorbachev.
+OEA|pol|Une países das Américas (sigla)|Começa com "Organização dos Estados".
+EUA|geo|País de Nova York (sigla)
+ABL|art|Casa de Letras de Machado (sigla)|Academia fundada em 1897, no Rio de Janeiro.
+USP|hum|Universidade paulista (sigla)
+MEC|pol|Ministério do ensino (sigla)
+NBA|pop|Liga americana de basquete (sigla)
+HQ|pop|Gibi (sigla)|São as iniciais de história em quadrinhos.
+CIA|pop|Agência dos espiões americanos (sigla)
+IBGE|geo|Faz o Censo no Brasil (sigla)
+ENEM|hum|Prova para entrar na faculdade (sigla)
+OTAN|pol|Aliança militar do Ocidente (sigla)|Criada em 1949. Em inglês, a ordem das letras se inverte: NATO.
+aço|nat|Liga de ferro e carbono
+aro|sig|Anel; círculo
+arco|mus|Faz soar o violino
+rol|sig|Lista
+rum|sig|Bebida dos piratas
+gol|sig|Momento máximo do futebol
+elo|sig|Anel da corrente
+ego|hum|Conceito de Freud entre o id e o superego|Em latim quer dizer "eu".
+id|hum|Parte instintiva da mente, para Freud|Só duas letras. Os outros dois são o ego e o superego.
+réu|pol|Acusado no tribunal
+voo|sig|Viagem de avião
+vão|sig|Espaço vazio
+via|geo|(?) Láctea, nossa galáxia
+via|sig|Estrada
+três|sig|Um triângulo tem (?) lados
+dois|sig|Um par
+seis|sig|Lados de um hexágono
+sete|sig|Total de cores do arco-íris
+oito|sig|Total de patas da aranha
+nove|sig|Total de musas da mitologia grega
+dez|sig|Nota máxima
+mil|sig|Um milênio tem (?) anos
+cem|sig|Total de anos de um século
+pés|sig|Calçam sapatos
+par|sig|Dupla
+par|nat|Número divisível por dois
+nora|sig|Mulher do filho
+osga|lu|Lagartixa, em Portugal|Quatro letras, começa com O.
+# ---- idiomas: inglês
+sun|en|Sol, em inglês|Aparece em Sunday, o domingo.
+sky|en|Céu, em inglês|Lembre de "Lucy in the (?) with Diamonds", dos Beatles.
+sea|en|Mar, em inglês|Está em "seafood", frutos do mar.
+eye|en|Olho, em inglês|Lê-se "ai" e é igual de trás para frente.
+ear|en|Orelha, em inglês|Está em "earphone", fone de ouvido.
+arm|en|Braço, em inglês|Quase igual ao começo de "armário".
+leg|en|Perna, em inglês|Está em "legging", a calça justa.
+cat|en|Gato, em inglês|Troque uma letra do início de "gato" e corte o final.
+dog|en|Cachorro, em inglês|Está em "hot (?)", o cachorro-quente.
+ant|en|Formiga, em inglês|O Homem-Formiga da Marvel é (?)-Man.
+bee|en|Abelha, em inglês|Os irmãos de "Stayin' Alive" são os (?) Gees.
+egg|en|Ovo, em inglês|Termina com letra dobrada.
+tea|en|Chá, em inglês|Lê-se "ti".
+ice|en|Gelo, em inglês|Está em "(?) cream", sorvete.
+air|en|Ar, em inglês|Está em "(?) bag", do carro.
+red|en|Vermelho, em inglês|Está em "(?) carpet", o tapete dos famosos.
+one|en|Um, em inglês|Number (?): o número um.
+two|en|Dois, em inglês|Tem um W no meio que não se pronuncia.
+ten|en|Dez, em inglês|É "net" de trás para frente.
+yes|en|Sim, em inglês|"(?), we can" foi o lema de Obama.
+old|en|Velho, em inglês|Está em "(?) school", à moda antiga.
+new|en|Novo, em inglês|Está em (?) York.
+eat|en|Comer, em inglês|É "tea" com as letras trocadas de lugar.
+use|en|Usar, em inglês|Igual ao português "(?) com moderação".
+ask|en|Perguntar, em inglês|Três letras: vogal, S e K.
+run|en|Correr, em inglês|"(?), Forrest, (?)!"
+day|en|Dia, em inglês|Está em "birthday", aniversário.
+name|en|Nome, em inglês|"My (?) is..."
+time|en|Tempo, em inglês|Em português, a mesma escrita é uma equipe.
+love|en|Amor, em inglês|"All You Need Is (?)", dos Beatles.
+home|en|Lar, em inglês|(?) office: trabalho em casa.
+moon|en|Lua, em inglês|Está em "moonwalk", o passo de Michael Jackson.
+star|en|Estrela, em inglês|"(?) Wars" é Guerra nas Estrelas.
+tree|en|Árvore, em inglês|Parece "three", mas sem o H.
+rain|en|Chuva, em inglês|"Purple (?)", sucesso de Prince.
+rose|en|Rosa, a flor, em inglês|É o nome da mocinha de "Titanic".
+east|en|Leste, em inglês|É o oposto de "west".
+iron|en|Ferro, em inglês|O Homem de Ferro é (?) Man.
+idea|en|Ideia, em inglês|Só falta uma letra em relação ao português.
+age|en|Idade, em inglês|A Era do Gelo é "Ice (?)".
+oil|en|Óleo, em inglês|Rima com "boil", ferver.
+owl|en|Coruja, em inglês|Ave das cartas de Harry Potter.
+her|en|Dela, em inglês|Título do filme em que um homem se apaixona por um sistema.
+she|en|Ela, em inglês|"(?) Loves You", dos Beatles.
+our|en|Nosso, em inglês|É "hour" sem o H.
+me|en|Mim, em inglês|"Love (?) Do", dos Beatles.
+we|en|Nós, em inglês|"(?) Are the Champions", do Queen.
+my|en|Meu, em inglês|"(?) name is..."
+no|en|Não, em inglês|Mais curto que em português: perde o til e o A.
+go|en|Ir, em inglês|"Let It (?)", a canção de "Frozen".
+end|en|Fim, em inglês|"The (?)", no final dos filmes.
+art|en|Arte, em inglês|Corte a última letra do português.
+toe|en|Dedo do pé, em inglês|Três letras; está em "tiptoe", na ponta dos pés.
+rice|en|Arroz, em inglês|Rima com "ice".
+nose|en|Nariz, em inglês|Rima com "rose".
+water|en|Água, em inglês|Está em "waterproof", à prova d'água.
+house|en|Casa, em inglês|É o nome do médico ranzinza da série.
+apple|en|Maçã, em inglês|É a marca do iPhone.
+green|en|Verde, em inglês|Está em "Greenpeace".
+blue|en|Azul, em inglês|O plural dá nome a um gênero musical.
+heart|en|Coração, em inglês|Esconde a palavra "ear".
+earth|en|Terra, em inglês|Tem as mesmas letras de "heart".
+ocean|en|Oceano, em inglês|Corte a última letra do português.
+# ---- espanhol
+oso|es|Urso, em espanhol|Igual de trás para frente.
+ajo|es|Alho, em espanhol|Muitas palavras com LH ganham J em espanhol.
+ojo|es|Olho, em espanhol|Muitas palavras com LH ganham J em espanhol.
+hoy|es|Hoje, em espanhol|Três letras, termina em Y.
+ayer|es|Ontem, em espanhol|Quatro letras, com Y.
+uno|es|Um, em espanhol|É também um jogo de cartas coloridas.
+dos|es|Dois, em espanhol|Corte uma letra do português.
+yo|es|Eu, em espanhol|"(?) te quiero."
+él|es|Ele, em espanhol|Corte a última letra do português.
+el|es|O, artigo em espanhol|Está em "(?) Niño".
+muy|es|Muito, em espanhol|"(?) bien!"
+rojo|es|Vermelho, em espanhol|Parece "roxo", mas engana.
+año|es|Ano, em espanhol|Troque o N do português por Ñ.
+ella|es|Ela, em espanhol|Tem letra dobrada.
+rey|es|Rei, em espanhol|Troque a última letra do português.
+sur|es|Sul, em espanhol|Troque a última letra do português.
+ave|es|Pássaro grande, em espanhol|Igualzinha ao português.
+ola|es|Onda, em espanhol|É a onda que a torcida faz no estádio.
+hola|es|Olá, em espanhol|Começa com uma letra muda.
+hijo|es|Filho, em espanhol|Começa com H e tem J.
+hija|es|Filha, em espanhol|Começa com H e tem J.
+isla|es|Ilha, em espanhol|Lembra "Islândia".
+calle|es|Rua, em espanhol|"(?) 13", grupo porto-riquenho.
+perro|es|Cachorro, em espanhol|Tem RR no meio.
+leche|es|Leite, em espanhol|Dulce de (?), o doce argentino.
+queso|es|Queijo, em espanhol|Troque o IJ do português por S.
+pollo|es|Frango, em espanhol|Em "Breaking Bad", "Los (?)s Hermanos".
+playa|es|Praia, em espanhol|Troque o I e acrescente L.
+libro|es|Livro, em espanhol|Troque o V do português.
+cena|es|Jantar, em espanhol|Em português, é parte de uma peça de teatro.
+ropa|es|Roupa, em espanhol|Corte uma letra do português.
+enero|es|Janeiro, em espanhol|Primeiro mês. Corte o J.
+lunes|es|Segunda-feira, em espanhol|Vem de "luna", a lua.
+ahora|es|Agora, em espanhol|Troque o G por uma letra muda.
+adiós|es|Adeus, em espanhol|Começa com A e termina com S.
+coche|es|Carro, em espanhol|Em português, é uma carruagem antiga.
+silla|es|Cadeira, em espanhol|Parece "sela", com LL.
+rana|es|Rã, em espanhol|Quatro letras; lembra o nome científico.
+tía|es|Irmã da mãe, em espanhol|Igual ao português, com acento.
+niño|es|Menino, em espanhol|Fenômeno climático: El (?).
+amigo|es|Companheiro, em espanhol|Igual ao português.
+mano|es|Mão, em espanhol|Em português, é irmão.
+agua|es|Água, em espanhol|Igual ao português, sem acento.
+# ---- tupi
+ita|tu|Pedra, em tupi|Está em Itabira e Itaipu.|Língua_tupi
+una|tu|Preto, em tupi|Está em graúna, o pássaro negro.
+açu|tu|Grande, em tupi|Está em Iguaçu, "água grande".
+mirim|tu|Pequeno, em tupi|É também o nome dado a times de crianças.
+jaci|tu|Lua, em tupi|Quatro letras; também é nome de pessoa.
+abá|tu|Homem, pessoa, em tupi|Lê-se igual de trás para frente.|Língua_tupi
+cunhã|tu|Mulher, em tupi|(?)-poranga é a moça bonita do Boi de Parintins.
+caá|tu|Mato, folha, em tupi|Está em caatinga, "mata branca".
+tinga|tu|Branco, em tupi|Está em caatinga.
+pirá|tu|Peixe, em tupi|Está em piranha e piracema.
+taba|tu|Aldeia indígena|Vem do tupi; é um conjunto de ocas.
+curumim|tu|Menino, palavra de origem tupi|Também se diz "curumi".|Língua_tupi
+igara|tu|Canoa, em tupi|Está em igarapé, "caminho de canoa".
+piranga|tu|Vermelho, em tupi|Está em Ipiranga, "rio vermelho".
+catu|tu|Bom, em tupi|Está em Botucatu.
+poranga|tu|Bonita, em tupi|Cunhã-(?), título na festa de Parintins.
+paraná|tu|Rio grande, em tupi|É também um estado do Sul.
+tupã|tu|Trovão divino dos tupis|Quatro letras, termina com til.
+ipê|tu|Árvore de flor amarela, nome tupi|Três letras; existe também roxa e branca.
+arara|tu|Ave colorida de nome tupi|Lê-se igual de trás para frente.
+tatu|tu|Animal de casco, nome tupi|O nome vem de "casco duro".|Língua_tupi
+capim|tu|Mato que o gado come, nome tupi
+caju|tu|Fruta com castanha, nome tupi
+maracá|tu|Chocalho indígena|O plural virou instrumento latino.
+pipoca|tu|Milho estourado, nome tupi
+oca|tu|Moradia da taba|Três letras, vem do tupi.
+siri|tu|Crustáceo que anda de lado, nome tupi|É também a assistente de voz da Apple.
+cutia|tu|Roedor que enterra castanhas, nome tupi|Começa com CU; parece uma capivara pequena.
+jaca|sig|Fruta grande e de casca grossa
+saci|tu|Travesso de uma perna só
+Iara|tu|Mãe-d'água das lendas|Sereia dos rios, no folclore brasileiro.|Iara
+paca|tu|Roedor de nome tupi|Quatro letras; troque o T de "pata".
+# ---- Portugal
+comboio|lu|Trem, em Portugal|No Brasil, é um grupo de veículos juntos.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+autocarro|lu|Ônibus, em Portugal|Auto + um veículo de quatro rodas.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+telemóvel|lu|Celular, em Portugal|Junta "tele" e "móvel".|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+giro|lu|Bonito, legal, em Portugal|No Brasil, é uma volta.
+fixe|lu|Legal, em Portugal|É também o imperativo de fixar.
+bica|lu|Cafezinho, em Lisboa|No Brasil, é por onde sai a água.
+fato|lu|Terno, em Portugal|No Brasil, é um acontecimento.
+talho|lu|Açougue, em Portugal|No Brasil, é um corte.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+gelado|lu|Sorvete, em Portugal|É como ele deve ser servido.
+sandes|lu|Sanduíche, em Portugal|Começa igual, mas termina antes.
+sumo|lu|Suco, em Portugal|É também uma luta japonesa.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+rato|lu|Mouse, em Portugal|É a tradução do inglês.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+ecrã|lu|Tela, em Portugal|Vem do francês "écran".|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+golo|lu|Gol, em Portugal|Só tem uma letra a mais.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+relva|lu|Grama, em Portugal|Fica no estádio e começa com R.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+montra|lu|Vitrine, em Portugal|Lembra "mostra".
+malta|lu|Galera, turma, em Portugal|É também uma ilha do Mediterrâneo.
+boleia|lu|Carona, em Portugal|No Brasil, é a cabine do caminhão.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+peúga|lu|Meia curta, em Portugal|Cinco letras, começa com PE.
+bué|lu|Muito, na gíria de Portugal|Três letras; a gíria veio de Angola.
+miúdo|lu|Criança, em Portugal|No Brasil, é algo pequeno.
+tasca|lu|Boteco, em Portugal|Cinco letras, começa com T.
+natas|lu|Creme de leite, em Portugal|Está no nome do pastel de Belém.
+apelido|lu|Sobrenome, em Portugal|No Brasil, é o nome carinhoso.
+gajo|lu|Sujeito, cara, em Portugal|Quatro letras; o feminino termina em A.
+penso|lu|Curativo, em Portugal|"(?), logo existo."
+sítio|lu|Lugar, em Portugal|No Brasil, é uma chácara.
+equipa|lu|Time, em Portugal|No Brasil, termina com E.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
+paragem|lu|Ponto de ônibus, em Portugal|Vem do verbo parar.
+rapariga|lu|Moça, em Portugal|Feminino de rapaz.
+pá|lu|"Cara", na conversa lisboeta|Duas letras; aqui serve para cavar.
+# ---- francês
+oui|fr|Sim, em francês|Lê-se "uí".
+non|fr|Não, em francês|Igual de trás para frente.
+eau|fr|Água, em francês|Três vogais; lê-se "ô".
+amour|fr|Amor, em francês|Acrescente um U.
+merci|fr|Obrigado, em francês|Cinco letras; começa como "mercado".
+rue|fr|Rua, em francês|Troque a última letra.
+roi|fr|Rei, em francês|Luís XIV era o "(?) Soleil".
+ami|fr|Amigo, em francês|Corte o fim do português.
+mer|fr|Mar, em francês|Troque a vogal.
+lune|fr|Lua, em francês|Lembra "lunar".
+nuit|fr|Noite, em francês|Quatro letras; "bonne (?)".
+jour|fr|Dia, em francês|Está em "bonjour".
+pain|fr|Pão, em francês|Em inglês, a mesma escrita é dor.
+vin|fr|Vinho, em francês|Corte o fim do português.
+lait|fr|Leite, em francês|Está em "café au (?)".
+chat|fr|Gato, em francês|Na internet, é bate-papo.
+tête|fr|Cabeça, em francês|(?)-à-(?): conversa a dois.
+été|fr|Verão, em francês|Igual de trás para frente, com dois acentos.
+île|fr|Ilha, em francês|A de Paris é a "(?) de la Cité".
+bleu|fr|Azul, em francês|Mesmas letras do inglês, em outra ordem.
+une|fr|Uma, em francês|Troque a última letra do português.
+moi|fr|Mim, em francês|"Excusez-(?)."
+sel|fr|Sal, em francês|Troque a vogal.
+riz|fr|Arroz, em francês|Está dentro de "nariz".
+âme|fr|Alma, em francês|Três letras, com circunflexo.
+école|fr|Escola, em francês|Começa com E acentuado.
+livre|fr|Livro, em francês|Em português, quer dizer solto.
+ville|fr|Cidade, em francês|Está em Joinville.
+nez|fr|Nariz, em francês|Três letras, termina em Z.
+adieu|fr|Adeus, em francês|Contém "Dieu", Deus.
+salut|fr|Oi, em francês|Lembra "saudar".
+or|fr|Ouro, em francês|Corte o fim do espanhol "oro".
+la|fr|A, artigo em francês|"(?) vie en rose."
+le|fr|O, artigo em francês|"(?) Petit Prince."
+mère|fr|Mãe, em francês|Quatro letras; o pai é "père".
+rose|fr|Cor da vida de Édith Piaf|"La vie en (?)".
+ciel|fr|Céu, em francês|Parece "céu" com L no fim.
+bon|fr|Bom, em francês|(?) appétit!
+# ---- significado
+sábio|sig|Quem tem muito conhecimento
+astuto|sig|Esperto, sagaz
+ameno|sig|Agradável, suave
+árduo|sig|Trabalhoso, difícil
+ágil|sig|Ligeiro
+útil|sig|Que tem serventia
+raro|sig|Pouco comum
+raso|sig|Pouco profundo
+rara|sig|Pouco comum (fem.)
+caro|sig|De preço alto
+cara|sig|Rosto
+amar|sig|Querer bem
+amor|sig|Sentimento de Romeu e Julieta
+ateu|hum|Quem não crê em Deus
+atar|sig|Amarrar
+alar|sig|Dar asas
+aliar|sig|Unir
+arar|sig|Preparar a terra para plantar
+usar|sig|Utilizar
+unir|sig|Juntar
+ousar|sig|Atrever-se
+ouvir|mus|Usar os ouvidos
+orar|sig|Rezar
+irar|sig|Provocar raiva
+ralar|sig|Passar no ralador
+rir|sig|Mostrar alegria
+sair|sig|Ir para fora
+cair|sig|Levar um tombo
+subir|sig|Contrário de descer
+abrir|sig|Contrário de fechar
+olhar|sig|Dirigir a vista
+sorte|sig|O trevo de quatro folhas dá
+saúde|sig|Diz-se a quem espirra
+sede|sig|Vontade de beber água
+sede|pol|Local principal de uma empresa
+seda|sig|Tecido feito pelo bicho de casulo
+vela|sig|Ilumina o bolo de aniversário
+vale|geo|Terreno entre montanhas
+pele|nat|Maior órgão do corpo
+Pelé|his|Rei do futebol
+ideia|hum|O que surge na mente
+idem|sig|O mesmo, em latim|Quatro letras; aparece em listas e notas de rodapé.
+item|sig|Cada ponto de uma lista
+ônus|sig|Encargo, peso
+apto|sig|Capaz, habilitado
+área|geo|Medida de uma superfície
+areia|geo|Cobre o deserto do Saara
+aroma|sig|Cheiro agradável
+ator|pop|Quem interpreta papéis
+atriz|pop|Fernanda Montenegro, por profissão
+aula|hum|O professor dá
+aluno|hum|Quem estuda na escola
+anel|sig|Joia de dedo
+anis|sig|Erva-doce
+arroz|sig|Par do feijão
+bolo|sig|Tem velinhas na festa
+cama|sig|Móvel de dormir
+casa|sig|Moradia
+copo|sig|Recipiente para beber
+dado|sig|Cubo de jogar
+dama|sig|Peça poderosa do xadrez
+dedo|nat|Polegar ou mindinho
+dica|sig|Ajuda para resolver a cruzadinha
+doce|sig|Sabor do açúcar
+data|his|7 de setembro de 1822, por exemplo
+eixo|geo|Linha em torno da qual a Terra gira
+eixo|his|Aliança de Alemanha, Itália e Japão|Foi o bloco inimigo dos Aliados na Segunda Guerra.
+elite|hum|Camada mais privilegiada da sociedade
+erro|sig|Engano
+etapa|sig|Fase
+exato|sig|Preciso, correto
+exame|sig|Prova, teste
+faca|sig|Talher que corta
+fala|sig|Uso da voz para se comunicar
+fama|pop|Glória das celebridades
+fila|sig|Uma pessoa atrás da outra
+foca|nat|Mamífero marinho dos polos
+fogo|nat|Resultado da combustão
+folha|nat|Parte da planta que faz fotossíntese
+gato|nat|Felino que mia
+gema|nat|Parte amarela do ovo
+hino|mus|Canto oficial de um país
+hora|sig|Sessenta minutos
+Ícaro|art|Voou perto demais do Sol|Personagem grego de asas de cera, filho de Dédalo.
+irmã|sig|Filha dos mesmos pais
+isca|sig|Vai no anzol
+lado|sig|O quadrado tem quatro iguais
+lago|geo|Titicaca, por exemplo
+lama|sig|Terra molhada
+lar|sig|A casa da família
+lata|sig|Embalagem de sardinha
+leal|sig|Fiel
+leão|nat|Rei dos animais
+lema|sig|Frase que resume um ideal
+lento|sig|Vagaroso
+lenda|art|Narrativa popular como a do Curupira
+leste|geo|Onde o Sol nasce
+oeste|geo|Onde o Sol se põe
+norte|geo|Para onde a bússola aponta
+sul|geo|Região de Santa Catarina
+lobo|nat|Vilão dos Três Porquinhos
+loja|sig|Local de compras
+luta|his|Combate
+mala|sig|Vai cheia na viagem
+mapa|geo|Representação de um território
+mesa|sig|Móvel das refeições
+meta|sig|Objetivo
+mina|geo|Lugar de extrair minério
+mito|art|Narrativa de deuses e heróis
+moda|pop|O que está em voga
+morro|geo|Pequena elevação
+mula|nat|Filha de jumento com égua
+muro|his|Caiu em Berlim, em 1989
+nada|sig|Coisa nenhuma
+nave|pop|Transporte dos astronautas
+navio|his|Embarcação grande
+neve|geo|Cai no inverno europeu
+noite|nat|Contrário de dia
+nome|sig|Vem antes do sobrenome
+nota|mus|Dó, ré ou mi
+novo|sig|Recém-feito
+nuvem|nat|Vapor de água condensado no céu
+obra|art|Criação de um artista
+olá|sig|Saudação
+olho|nat|Órgão da visão
+onda|geo|O surfista desliza nela
+onça|nat|Felino pintado do Pantanal
+ontem|sig|O dia antes de hoje
+ouro|nat|Metal do primeiro lugar
+ovni|pop|Disco voador|São as iniciais de objeto voador não identificado.
+pata|nat|Pé de animal
+pato|nat|Ave que faz quá-quá
+pera|nat|Fruta de forma alongada
+pena|nat|Cobre o corpo das aves
+peso|geo|Moeda da Argentina
+pico|geo|Topo da montanha
+pino|sig|Peça de encaixe
+pipa|sig|Papagaio de papel
+poço|geo|Buraco de onde se tira água
+polo|geo|Norte ou Sul, nos extremos da Terra
+raio|nat|Descarga elétrica do céu
+raiz|nat|Fixa a planta no solo
+ramo|nat|Galho
+rede|sig|Balança na varanda
+reta|nat|Linha sem curvas
+rima|art|"Amor" com "flor"
+riso|sig|Reação a uma piada
+roda|his|Grande invenção circular
+rosa|nat|Flor com espinhos
+Rosa|art|Guimarães (?), de "Grande Sertão"
+roupa|sig|Camisa, calça ou vestido
+saia|sig|Roupa feminina
+sala|sig|Cômodo do sofá
+sapo|nat|Coaxa na lagoa
+selo|sig|Vai colado na carta
+selva|geo|Floresta densa
+serra|geo|Cadeia de montanhas
+sino|sig|Toca na igreja
+soro|nat|Hidrata o doente
+sopa|sig|Prato que se toma de colher
+taxa|pol|Tributo por um serviço
+teia|nat|Armadilha da aranha
+tela|art|Suporte do pintor
+tema|sig|Assunto
+teto|sig|Parte de cima da sala
+time|sig|Equipe
+tipo|sig|Espécie, modelo
+tiro|sig|Disparo
+toca|sig|Abrigo do coelho
+topo|sig|Parte mais alta
+trio|mus|Conjunto de três
+urna|pol|Recebe os votos
+urso|nat|O panda é um
+vaca|nat|Dá leite
+vaso|sig|Recipiente de flores
+veia|nat|Leva o sangue ao coração
+vida|nat|O que a biologia estuda
+vila|geo|Pequena povoação
+vinho|sig|Bebida feita de uva
+zero|nat|Número antes do um
+zebra|nat|Africana listrada
+abril|his|Mês de Tiradentes
+aliado|his|Parceiro de guerra
+amigo|sig|Companheiro
+animal|nat|Ser do reino do leão
+atento|sig|Que presta atenção
+sonho|hum|Freud escreveu sobre sua interpretação
+sereno|sig|Calmo, tranquilo
+sutil|sig|Quase imperceptível
+tenaz|sig|Persistente
+tédio|sig|Falta do que fazer
+trama|art|Enredo
+veloz|sig|Rápido
+vital|sig|Essencial à vida
+oásis|geo|Ponto com água no deserto
+Oasis|mus|Banda de "Wonderwall"|Grupo dos irmãos Gallagher. O nome é um lugar com água no deserto.
+# ---- história
+Cabral|his|Chegou ao Brasil em 1500
+Roma|his|Império de Júlio César
+Nero|his|Imperador do grande incêndio de Roma|Quatro letras; governou de 54 a 68.
+César|his|Júlio (?), general romano
+Átila|his|Rei dos hunos|Conhecido como "flagelo de Deus".
+Atenas|his|Berço da democracia
+Troia|his|Cidade do cavalo de madeira
+inca|his|Povo andino vencido por Pizarro|Civilização dos Andes, no atual Peru.
+maia|his|Povo antigo de Yucatán|Civilização da América Central, famosa pelo calendário.
+asteca|his|Povo de Montezuma|Sua capital ficava onde hoje é a Cidade do México.
+faraó|his|Rei do Egito antigo
+múmia|his|Corpo preservado no Egito
+Nilo|geo|Rio do Egito
+feudo|his|Terra do senhor medieval|Cinco letras; dá nome ao feudalismo.
+servo|his|Trabalhador preso ao feudo
+nobre|his|Conde ou duque
+Zumbi|his|Líder de Palmares
+Canudos|his|Guerra de Antônio Conselheiro|Foi contada em "Os Sertões", de Euclides da Cunha.
+Dutra|his|Presidente do Brasil de 1946 a 1951|Dá nome à rodovia que liga Rio e São Paulo.
+Vargas|his|Presidente do Estado Novo|Governou de 1930 a 1945 e voltou em 1951.
+Lenin|his|Líder da Revolução Russa
+czar|his|Título dos imperadores russos|Quatro letras, começa com C. Vem de "César".
+nau|his|Navio das grandes navegações|Santa Maria, de Colombo, era uma.
+vela|his|Pano que movia os navios
+viga|sig|Peça que sustenta a construção
+xá|his|Título do antigo rei do Irã|Duas letras. O último foi deposto em 1979.
+guerra|his|Conflito armado
+império|his|Regime de Dom Pedro II
+colônia|his|O que o Brasil foi de Portugal
+Isabel|his|Princesa da Lei Áurea
+Ceuta|his|Cidade tomada por Portugal em 1415|Fica no norte da África, diante de Gibraltar.
+real|his|Relativo ao rei
+real|pol|Moeda do Brasil
+Itu|his|Cidade paulista da convenção de 1873|Três letras. O encontro foi republicano; hoje é famosa pelos objetos gigantes.|Convenção_de_Itu
+tear|his|Máquina de tecer da Revolução Industrial
+trono|his|Assento do rei
+coroa|his|Joia na cabeça da rainha
+arma|his|Espada ou canhão
+Noé|his|Construiu a arca
+arca|his|Barco de Noé
+Abel|his|Irmão de Caim
+Caim|his|Irmão de Abel
+# ---- arte e livros
+Dalí|art|Pintor dos relógios derretidos|Espanhol surrealista de bigode famoso.
+Miró|art|Pintor catalão de formas coloridas|O primeiro nome é Joan.|Joan_Miró
+Goya|art|Pintor espanhol de "A Maja Nua"|Quatro letras, com Y.
+Monet|art|Pintor das ninfeias|Francês impressionista. Não confunda com Manet.|Claude_Monet
+Manet|art|Pintor de "Olympia"|Francês. Não confunda com o pintor das ninfeias.
+Frida|art|(?) Kahlo, pintora mexicana
+Tarsila|art|Pintou "Abaporu"||Tarsila_do_Amaral
+Picasso|art|Pintou "Guernica"
+museu|art|O Louvre é um
+musa|art|Inspira o poeta
+ópera|art|Teatro cantado
+poema|art|Texto em versos
+poeta|art|Drummond, por ofício
+verso|art|Linha do poema
+prosa|art|Texto que não é em versos
+conto|art|Narrativa curta
+autor|art|Quem escreve a obra
+livro|art|Tem capa e páginas
+teatro|art|Arte do palco
+arte|art|Pintura ou escultura
+arte|art|(?) Moderna, tema da Semana de 1922
+ode|art|Poema de louvor|Três letras. Pessoa escreveu a "(?) Marítima".
+Lima|art|(?) Barreto, de "Policarpo Quaresma"
+Lima|geo|Capital do Peru
+Amado|art|Jorge (?), de "Capitães da Areia"
+Iracema|art|A virgem dos lábios de mel
+Capitu|art|Tinha olhos de ressaca
+Emília|art|Boneca do Sítio do Picapau Amarelo
+Alice|art|Foi ao País das Maravilhas
+Clarice|art|(?) Lispector, de "A Hora da Estrela"
+Ema|art|(?) Bovary, em algumas traduções|O nome é igual ao da maior ave brasileira.
+ema|nat|Maior ave do Brasil
+Ilíada|art|Epopeia de Homero sobre Troia|O outro poema dele é a "Odisseia".
+Sancho|art|(?) Pança, escudeiro de Dom Quixote
+Machado|art|(?) de Assis
+Assis|art|Machado de (?)
+Otelo|art|Mouro ciumento de Shakespeare
+Poe|art|Autor do poema "O Corvo"|Escritor americano, de primeiro nome Edgar.
+Kafka|art|Autor de "A Metamorfose"|Nasceu em Praga. Cinco letras, duas delas K.
+Dante|art|Autor de "A Divina Comédia"
+ato|sig|Feito, atitude
+cena|pop|Trecho de um filme
+cena|art|Parte de uma peça
+rococó|art|Estilo rebuscado depois do barroco|Rima com "cocó" e repete sílabas.
+barroco|art|Estilo de Aleijadinho
+oleiro|art|Quem faz vasos de barro
+tinta|art|O pintor usa
+pincel|art|Espalha a tinta
+Rodin|art|Escultor de "O Pensador"|Francês, cinco letras, primeiro nome Auguste.
+# ---- pop
+Shrek|pop|Ogro verde do cinema
+ogro|pop|Shrek é um
+Elsa|pop|Rainha do gelo em "Frozen"
+Olaf|pop|Boneco de neve de "Frozen"
+Nemo|pop|Peixinho procurado pelo pai
+Dory|pop|Peixe azul sem memória
+Simba|pop|O Rei Leão
+Nala|pop|Companheira de Simba|Quatro letras, com A no final.
+Yoda|pop|Mestre jedi verde e baixinho
+Leia|pop|Princesa de "Star Wars"
+jedi|pop|Cavaleiro de sabre de luz
+Thor|pop|Deus do trovão da Marvel
+Loki|pop|Irmão trapaceiro de Thor
+Hulk|pop|Gigante verde da Marvel
+Batman|pop|Herói de Gotham
+Robin|pop|Parceiro do Batman
+Coringa|pop|Palhaço vilão de Gotham
+Oscar|pop|Prêmio do cinema
+Emmy|pop|Prêmio da TV americana|Quatro letras, com M dobrado.
+série|pop|"Friends" ou "Lost"
+Lost|pop|Série de náufragos numa ilha|Quer dizer "perdido", em inglês.
+Ross|pop|Paleontólogo de "Friends"|Irmão de Monica, na série.
+novela|pop|"Avenida Brasil" é uma
+cinema|pop|Sétima arte
+Titanic|pop|Filme com Jack e Rose
+Avatar|pop|Filme dos seres azuis de Pandora
+Matrix|pop|Filme da pílula vermelha
+Rocky|pop|Boxeador vivido por Stallone
+Rambo|pop|Soldado vivido por Stallone
+Mario|pop|Encanador dos videogames
+Luigi|pop|Irmão de Mario
+Sonic|pop|Ouriço azul dos games
+Hermione|pop|Amiga de Harry Potter
+Rony|pop|Amigo ruivo de Harry Potter|Quatro letras, termina em Y na edição brasileira.
+Goku|pop|Herói de "Dragon Ball"
+Naruto|pop|Ninja loiro dos animes
+anime|pop|Desenho animado japonês
+mangá|pop|Quadrinho japonês
+Mônica|pop|Dona do coelho Sansão
+Magali|pop|Comilona da turma da Mônica
+Cascão|pop|Foge do banho nos gibis
+Bart|pop|Filho de Homer Simpson
+Lisa|pop|Irmã saxofonista de Bart
+Homer|pop|Pai da família Simpson
+Moe|pop|Dono do bar dos Simpsons|Três letras, com O no meio.
+Barbie|pop|Boneca do filme de 2023
+Ken|pop|Namorado da Barbie
+ator|pop|Selton Mello ou Wagner Moura
+Alien|pop|"(?), o Oitavo Passageiro"
+Tarzan|pop|Homem criado por macacos
+Zorro|pop|Herói mascarado que marca um Z
+Woody|pop|Caubói de "Toy Story"
+meme|pop|Piada que viraliza na internet
+Nárnia|pop|Reino de Aslam, o leão
+Frodo|pop|Hobbit que carrega o Um Anel
+Drácula|pop|Vampiro da Transilvânia
+Up|pop|Filme da casa com balões (título original)|Duas letras. Quer dizer "para cima", em inglês.
+# ---- música
+samba|mus|Ritmo de Cartola
+baião|mus|Ritmo de Luiz Gonzaga
+forró|mus|Dança das festas juninas
+frevo|mus|Dança do Carnaval do Recife
+bossa|mus|(?) nova, estilo de João Gilberto
+rock|mus|Estilo dos Rolling Stones
+jazz|mus|Estilo de Louis Armstrong
+funk|mus|Estilo de Anitta
+reggae|mus|Estilo de Bob Marley
+fado|mus|Canção típica de Lisboa|Amália Rodrigues foi sua rainha. Quatro letras.
+tango|mus|Ritmo de Buenos Aires
+salsa|mus|Ritmo caribenho que também é tempero
+choro|mus|Gênero de Pixinguinha
+violão|mus|Tem seis cordas
+viola|mus|Instrumento caipira
+piano|mus|Tem teclas brancas e pretas
+flauta|mus|Instrumento de sopro
+harpa|mus|Instrumento dos anjos
+sax|mus|Instrumento de sopro do jazz, abreviado
+tuba|mus|Grande instrumento de sopro
+lira|mus|Instrumento de cordas de Orfeu|Quatro letras; é parecida com uma pequena harpa.
+gaita|mus|Toca-se soprando, no blues
+cuíca|mus|Tambor que "chora" no samba|Cinco letras, começa com C.
+pandeiro|mus|Instrumento da roda de samba
+bumbo|mus|Tambor grande
+surdo|mus|Tambor que marca o samba
+solo|mus|Trecho de um só músico
+duo|mus|Conjunto de dois
+coro|mus|Grupo que canta junto
+ária|mus|Canto solo da ópera|Quatro letras; as mais famosas são de Puccini e Verdi.
+Elis|mus|(?) Regina, cantora
+Gil|mus|Cantor de "Aquele Abraço"
+Gal|mus|(?) Costa, cantora baiana
+Rita|mus|(?) Lee, rainha do rock brasileiro
+Lee|mus|Rita (?), roqueira
+Caetano|mus|Cantor de "Sozinho" e "Leãozinho"
+Anitta|mus|Cantora de "Envolver"
+Raul|mus|(?) Seixas, o Maluco Beleza
+Cazuza|mus|Cantor de "Exagerado"
+Djavan|mus|Cantor de "Oceano"
+Alcione|mus|Cantora de "Não Deixe o Samba Morrer"
+Bach|mus|Compositor barroco alemão|Quatro letras; Johann Sebastian.
+Mozart|mus|Gênio de Salzburgo
+Queen|mus|Banda de Freddie Mercury
+Abba|mus|Grupo sueco de "Dancing Queen"
+Lennon|mus|John, dos Beatles
+Elton|mus|(?) John, cantor inglês
+Elvis|mus|O Rei do Rock
+Adele|mus|Cantora de "Hello"
+Shakira|mus|Colombiana de "Waka Waka"
+Madonna|mus|Rainha do pop
+letra|mus|Texto da canção
+ritmo|mus|A bateria marca
+canto|mus|Arte de Maria Bethânia
+Ary|mus|(?) Barroso, de "Aquarela do Brasil"|Três letras, termina em Y.
+Noel|mus|(?) Rosa, sambista de Vila Isabel
+Ivete|mus|(?) Sangalo, cantora
+iê|mus|Repetido três vezes: estilo da Jovem Guarda|Duas letras: "(?)-(?)-(?)".
+# ---- política e sociologia
+voto|pol|Escolha do eleitor
+povo|pol|Dele emana todo o poder
+Lula|pol|Presidente que foi metalúrgico
+Dilma|pol|Primeira presidenta do Brasil
+senado|pol|Casa de 81 membros em Brasília||Senado_Federal_do_Brasil
+senador|pol|Tem mandato de oito anos
+prefeito|pol|Governa a cidade
+vereador|pol|Legisla no município
+deputado|pol|Tem mandato de quatro anos na Câmara
+ministro|pol|Chefia uma pasta do governo
+eleitor|pol|Vota
+partido|pol|Agremiação política
+estado|pol|Pernambuco ou Bahia
+nação|pol|Povo com identidade comum
+poder|pol|Legislativo, Executivo ou Judiciário
+veto|pol|Recusa do presidente a uma lei
+pauta|pol|Lista de assuntos da sessão
+posse|pol|Cerimônia de início do mandato
+cargo|pol|Função pública
+greve|pol|Paralisação de trabalhadores
+classe|pol|Conceito central em Marx, a (?) social
+Marx|pol|Autor de "O Capital"
+Weber|pol|Sociólogo de "A Ética Protestante"|Alemão, primeiro nome Max.
+Freire|hum|Paulo (?), educador
+tribo|hum|Grupo com cultura comum
+casta|hum|Grupo social fechado da Índia|Quem nasce nela não muda. Cinco letras.
+rito|hum|Cerimônia religiosa ou social
+tabu|hum|Assunto proibido|Quatro letras; Freud escreveu "Totem e (?)".
+ONG|pol|Entidade sem fins lucrativos (sigla)
+ética|hum|Estudo da moral
+moral|hum|Conjunto de costumes e valores
+norma|pol|Regra
+censo|geo|Contagem da população
+renda|pol|Imposto de (?)
+juiz|pol|Dá a sentença
+júri|pol|Decide se o réu é culpado
+crise|pol|Momento grave da economia
+aliança|pol|Acordo entre partidos
+Mao|pol|Líder da Revolução Chinesa|Três letras, seguido de Tsé-tung.
+Che|his|(?) Guevara
+Evo|pol|(?) Morales, ex-presidente boliviano
+Obama|pol|Primeiro presidente negro dos EUA
+elo|sig|Vínculo, ligação
+# ---- geografia
+Acre|geo|Estado de Rio Branco
+Amapá|geo|Estado cortado pela linha do Equador, no Norte
+Bahia|geo|Estado do Pelourinho
+Ceará|geo|Terra de Iracema
+Goiás|geo|Estado em volta do Distrito Federal
+Pará|geo|Estado do Círio de Nazaré
+Natal|geo|Capital potiguar
+Natal|his|Festa de 25 de dezembro
+Belém|geo|Cidade do Ver-o-Peso
+Manaus|geo|Capital do Teatro Amazonas
+Recife|geo|Capital de Pernambuco
+Olinda|geo|Cidade dos bonecos gigantes
+Brasil|geo|Maior país da América do Sul
+Peru|geo|País de Machu Picchu
+Chile|geo|País comprido do Pacífico
+Cuba|geo|Ilha de Havana
+Haiti|geo|País vizinho da República Dominicana
+Egito|geo|País das pirâmides
+Mali|geo|País africano de Tombuctu|Quatro letras; teve um império muito rico em ouro.
+Gana|geo|País africano de capital Acra|Quatro letras; em português, também é vontade.
+Togo|geo|País africano de capital Lomé|Quatro letras, vizinho de Gana.
+Angola|geo|País de Luanda
+Irã|geo|Antiga Pérsia
+Iraque|geo|País de Bagdá
+Omã|geo|País árabe de capital Mascate|Três letras, vizinho do Iêmen.
+Iêmen|geo|País árabe de capital Saná
+Índia|geo|País do Taj Mahal
+China|geo|País da Grande Muralha
+Japão|geo|País do sol nascente
+Nepal|geo|País do monte Everest
+Laos|geo|País asiático sem litoral|Quatro letras, entre a Tailândia e o Vietnã.
+Seul|geo|Capital da Coreia do Sul
+Tóquio|geo|Capital do Japão
+Ásia|geo|Maior continente
+África|geo|Continente do Saara
+Europa|geo|Continente da França
+Oceania|geo|Continente da Austrália
+Itália|geo|País em forma de bota
+Paris|geo|Cidade da Torre Eiffel
+Milão|geo|Cidade italiana da moda
+Oslo|geo|Capital da Noruega|Quatro letras; começa e termina com O.
+Roma|geo|Cidade do Coliseu
+Pisa|geo|Cidade da torre inclinada
+Reno|geo|Rio que passa por Colônia, na Alemanha|Quatro letras; nasce nos Alpes suíços.
+Sena|geo|Rio de Paris
+Tejo|geo|Rio de Lisboa
+Amazonas|geo|Rio mais caudaloso do mundo
+Xingu|geo|Rio que dá nome a um parque indígena|Cinco letras, começa com X.
+Andes|geo|Cordilheira da América do Sul
+Alpes|geo|Montanhas da Suíça
+ilha|geo|Terra cercada de água
+ilhéu|geo|Quem nasce em ilha
+baía|geo|A de Guanabara, no Rio
+cabo|geo|Ponta de terra que avança no mar
+delta|geo|Foz ramificada de um rio|É também a quarta letra grega.
+foz|geo|Onde o rio deságua
+clima|geo|Tropical ou temperado
+cerrado|geo|Bioma do Brasil Central
+caatinga|geo|Bioma do sertão
+mata|geo|(?) Atlântica, bioma do litoral
+rota|geo|Caminho, trajeto
+Saara|geo|Maior deserto quente do mundo
+Etna|geo|Vulcão da Sicília|Quatro letras; é um dos mais ativos da Europa.|Etna
+Fuji|geo|Monte símbolo do Japão
+Uruguai|geo|País de Montevidéu
+Aral|geo|Mar da Ásia Central que quase secou|Quatro letras, entre o Cazaquistão e o Uzbequistão.|Mar_de_Aral
+atol|geo|Ilha em forma de anel, de corais|Quatro letras; o das Rocas é brasileiro.
+Eire|geo|Irlanda, em irlandês|Quatro letras, começa e termina com E.
+# ---- natureza
+água|nat|H2O
+terra|nat|Terceiro planeta a partir do Sol
+Marte|nat|Planeta vermelho
+Vênus|nat|Planeta mais quente
+Saturno|nat|Planeta dos anéis famosos
+Júpiter|nat|Maior planeta
+Urano|nat|Sétimo planeta a partir do Sol
+Netuno|nat|Planeta mais distante do Sol
+Plutão|nat|Planeta-anão desde 2006
+cometa|nat|Halley é um
+átomo|nat|Tem prótons, nêutrons e elétrons
+íon|nat|Átomo com carga elétrica|Três letras. Pode ser cátion ou ânion.
+célula|nat|Unidade básica dos seres vivos
+gene|nat|Trecho do DNA que passa de pai para filho
+vírus|nat|Causa a gripe
+ferro|nat|Metal que enferruja
+cobre|nat|Metal dos fios elétricos
+prata|nat|Metal do segundo lugar
+iodo|nat|Vem adicionado ao sal de cozinha
+ozônio|nat|Gás da camada que filtra raios ultravioleta
+ácido|nat|O limão é
+flor|nat|Dela nasce o fruto
+fruto|nat|Protege a semente
+pólen|nat|A abelha espalha entre as flores
+alga|nat|Vive na água e faz fotossíntese
+fungo|nat|O cogumelo é um
+coral|nat|Forma recifes no mar
+inseto|nat|Tem seis patas
+aranha|nat|Tece a teia
+abelha|nat|Mora na colmeia
+baleia|nat|Maior animal do planeta
+tigre|nat|Felino listrado
+elefante|nat|Tem tromba
+girafa|nat|Tem o pescoço mais longo
+macaco|nat|Primata que gosta de banana
+galo|nat|Canta de madrugada
+pavão|nat|Abre a cauda em leque
+tucano|nat|Ave de bico enorme
+cobra|nat|Réptil sem patas
+iguana|nat|Lagarto verde das Américas
+ameba|nat|Ser de uma só célula
+Einstein|nat|Autor da teoria da relatividade
+Newton|nat|Pensou na gravidade sob a macieira
+Darwin|nat|Autor da teoria da evolução
+Curie|nat|Marie (?), dois prêmios Nobel
+nariz|nat|Órgão do olfato
+boca|nat|Nela ficam os dentes
+braço|nat|Vai do ombro à mão
+perna|nat|Tem joelho no meio
+unha|nat|Cresce na ponta do dedo
+sangue|nat|Corre nas veias
+calor|nat|Faz o gelo derreter
+vapor|nat|Água em estado gasoso
+gelo|nat|Água em estado sólido
+ímã|nat|Atrai metais
+nervo|nat|Transmite impulsos pelo corpo
+massa|nat|É medida em quilogramas
+onda|nat|A luz e o som se propagam assim
+osso|nat|Peça do esqueleto
+úmero|nat|Osso do braço|Cinco letras; vai do ombro ao cotovelo.
+ulna|nat|Osso do antebraço|Quatro letras; antes chamava-se cúbito.
+látex|nat|Líquido branco da seringueira
+aorta|nat|Maior artéria do corpo|Cinco letras; sai do coração.
+retina|nat|Camada do fundo do olho que capta luz
+anta|nat|Maior mamífero terrestre do Brasil
+# ---- humanas
+Platão|hum|Filósofo do mito da caverna
+Sócrates|hum|"Só sei que nada sei"
+Kant|hum|Filósofo da "Crítica da Razão Pura"|Quatro letras; alemão de Königsberg.
+Sartre|hum|Filósofo francês do existencialismo|Companheiro de Simone de Beauvoir.
+Freud|hum|Pai da psicanálise
+Jung|hum|Criou o conceito de inconsciente coletivo|Suíço, quatro letras. Foi discípulo de Freud.
+razão|hum|Faculdade de pensar
+mente|hum|A psicologia estuda
+lógica|hum|Estudo do raciocínio correto
+utopia|hum|Sociedade ideal imaginada por Thomas More
+cultura|hum|Costumes, crenças e artes de um povo
+alma|hum|O espírito, em oposição ao corpo
+idioma|hum|Português ou francês
+latim|hum|Língua que deu origem ao português
+verbo|hum|Palavra que indica ação
+sílaba|hum|"Ca", em "casa"
+vogal|hum|A, E, I, O ou U
+frase|hum|Conjunto de palavras com sentido
+Buda|hum|Fundador do budismo
+Alá|hum|Deus, no islamismo
+Meca|hum|Cidade sagrada do islã
+Torá|hum|Livro sagrado judaico
+Zen|hum|Corrente do budismo japonês|Virou adjetivo para quem é muito calmo.
+ioga|hum|Prática indiana de posturas e respiração
+carma|hum|Lei de causa e efeito no hinduísmo|Cinco letras; "calma" com R.
+orixá|hum|Divindade como Iemanjá ou Ogum
+Ogum|hum|Orixá guerreiro
+Exu|hum|Orixá mensageiro
+Oxum|hum|Orixá das águas doces
+Zeus|hum|Chefe dos deuses do Olimpo
+Hera|hum|Esposa de Zeus|Quatro letras, começa com H.
+Eros|hum|Deus grego do amor|Quatro letras; para os romanos era Cupido.
+Ares|hum|Deus grego da guerra|Quatro letras; para os romanos era Marte.
+Atena|hum|Deusa grega da sabedoria
+Apolo|hum|Deus grego das artes e do Sol
+Afrodite|hum|Deusa grega do amor
+Ísis|hum|Deusa egípcia, esposa de Osíris|Quatro letras; a escrita quase espelha.
+Odin|hum|Pai de Thor na mitologia nórdica
+Pã|hum|Deus grego dos bosques, metade bode|Duas letras; deu origem à palavra "pânico".
+escola|hum|Lugar de aprender
+aldeia|hum|Povoação indígena
+família|hum|Primeiro grupo social de uma pessoa
+ócio|hum|Tempo livre; o contrário de trabalho
+dever|hum|Obrigação
+saber|hum|Conhecimento
+social|hum|Relativo à sociedade
+# ---- reforço
+alô|sig|Saudação ao telefone
+amei|sig|Senti amor
+apê|sig|Moradia em prédio, na gíria
+arte|hum|Uma das humanidades
+asno|nat|Burro, jumento
+azar|sig|Contrário de sorte
+bar|sig|Lugar de tomar chope
+bala|sig|Doce de São Cosme e Damião
+bis|mus|Pedido do público no fim do show
+bota|sig|Calçado de cano alto
+cabo|sig|Parte por onde se segura a panela
+café|his|Produto que enriqueceu São Paulo
+calo|sig|Incomoda no pé
+cano|sig|Tubo de água
+caos|sig|Desordem total
+cera|sig|Material da vela
+chão|sig|Piso
+cola|sig|Gruda o papel
+dono|sig|Proprietário
+duna|geo|Monte de areia do deserto
+Duna|pop|Filme do planeta Arrakis|Quatro letras; o título é um monte de areia.
+eles|sig|Aqueles homens
+elas|sig|Aquelas mulheres
+era|nat|A (?) do Gelo
+erva|nat|Planta do chimarrão
+esse|sig|Pronome demonstrativo
+este|sig|Pronome para o que está perto
+essa|sig|Pronome demonstrativo feminino
+está|sig|Do verbo estar: ele (?)
+eram|sig|Passado de "são"
+gênio|sig|Pessoa de talento extraordinário
+grão|nat|Semente do milho
+grito|his|O do Ipiranga foi de Dom Pedro I
+Haia|geo|Cidade holandesa do tribunal internacional|Quatro letras, começa com H.
+item|pol|Cada assunto da pauta
+jogo|sig|Xadrez ou dominó
+leme|his|Dirige o navio
+lira|geo|Antiga moeda da Itália
+loba|his|Amamentou Rômulo e Remo
+Remo|his|Irmão de Rômulo
+remo|sig|Move a canoa
+luar|nat|Claridade noturna
+Mali|his|Império africano de Mansa Musa|Quatro letras. Mansa Musa é lembrado como um dos homens mais ricos da história.|Mansa_Musa
+mago|pop|Gandalf ou Merlin
+meia|sig|Usada dentro do sapato
+menu|sig|Cardápio
+mola|sig|Peça que estica e encolhe
+nata|nat|Camada gordurosa do leite
+ninho|nat|Casa do passarinho
+Olga|his|(?) Benário, militante entregue aos nazistas|Foi companheira de Luís Carlos Prestes.|Olga_Benário_Prestes
+osso|sig|Presente do cachorro
+ovos|sig|Ingrediente da omelete
+par|mus|Dança-se forró em (?)
+pele|sig|Protege-se com filtro solar
+pia|sig|Lugar de lavar a louça
+ponte|geo|Liga as margens do rio
+porto|geo|Lugar onde os navios atracam
+rato|nat|Roedor que gosta de queijo
+rei|sig|Peça mais importante do xadrez
+rima|mus|Base das batalhas de MCs
+ruim|sig|Contrário de bom
+sai|sig|Vai para fora
+são|sig|Saudável
+sina|sig|Destino
+sola|sig|Parte de baixo do sapato
+soma|nat|Resultado de 2 + 2
+sono|nat|Vontade de dormir
+suor|nat|Sai pelos poros
+tese|hum|Trabalho final do doutorado
+tomo|art|Volume de uma obra
+trem|sig|Anda sobre trilhos
+trigo|nat|Cereal do pão
+usina|geo|Itaipu é uma
+uivo|nat|Voz do lobo
+vento|nat|Ar em movimento
+Vera|sig|(?) Cruz, nome antigo do Brasil
+vovô|sig|O pai do papai
+zona|geo|Área, região
+tosa|sig|Corte de pelo do cachorro
+aldeia|geo|Pequeno povoado
+Amon|his|Deus egípcio cultuado em Tebas|Quatro letras. Faz parte do nome de Tutancâmon.
+reino|his|Terra do rei
+Remy|pop|Ratinho cozinheiro de "Ratatouille"|Quatro letras, termina em Y.
+Dino|pop|Bicho de estimação dos Flintstones
+Lex|pop|(?) Luthor, inimigo do Superman
+Ted|pop|Urso de pelúcia desbocado do cinema|Três letras, termina em D.
+Rei|pop|"O (?) Leão"
+Sid|pop|Preguiça de "A Era do Gelo"
+astro|pop|Grande estrela do cinema
+tiara|pop|Enfeite de cabeça da Mulher-Maravilha
+elenco|pop|Conjunto de atores
+roteiro|pop|Texto do filme
+vilão|pop|Darth Vader ou Thanos
+herói|pop|Homem-Aranha, por exemplo
+Zeca|mus|(?) Pagodinho
+Tim|mus|(?) Maia, de "Gostava Tanto de Você"
+Rio|mus|Festival de rock: Rock in (?)
+nota|sig|O professor dá na prova
+lied|mus|Canção alemã de Schubert|Quatro letras, começa com L.
+agogô|mus|Instrumento de dois sinos do samba|Cinco letras; repete o G.
+alaúde|mus|Antigo instrumento de cordas|Seis letras, começa com AL.
+tenor|mus|Voz de Pavarotti
+ouvido|mus|Quem toca sem partitura toca de (?)
+Ivan|mus|(?) Lins, de "Madalena"
+Nando|mus|(?) Reis, ex-Titãs
+Titãs|mus|Banda de "Epitáfio"
+Edu|mus|(?) Lobo, de "Ponteio"|Três letras; apelido de Eduardo.
+Sá|mus|(?) & Guarabyra, dupla de "Sobradinho"|Duas letras; é também sobrenome de Mem de (?).
+Sá|his|Mem de (?), governador-geral|Duas letras. Ele e o sobrinho Estácio expulsaram os franceses do Rio.|Mem_de_Sá
+ateliê|art|Oficina do artista
+tomo|sig|Bebo
+ícone|art|Imagem sagrada russa
+cor|sig|Verde, por exemplo
+fábula|art|História com moral, de Esopo
+Eça|art|(?) de Queirós, de "Os Maias"|Três letras, com Ç.
+Iago|art|Vilão de "Otelo"|Quatro letras, começa com I.
+Jorge|art|(?) Amado
+Olavo|art|(?) Bilac, poeta
+Raul|art|(?) Pompeia, de "O Ateneu"
+acordo|pol|Resultado de uma boa negociação
+ação|pol|Processo na Justiça
+asilo|pol|Proteção política dada por outro país
+líder|pol|Quem conduz um grupo
+lado|pol|Esquerda ou direita, na política
+ideal|pol|Aquilo por que se luta
+euro|pol|Moeda da França
+dólar|pol|Moeda dos EUA
+réus|pol|São julgados no tribunal
+teto|pol|Limite de gastos do governo
+leis|pol|O deputado vota
+atas|pol|Registros de reuniões
+urnas|pol|São eletrônicas no Brasil desde 1996
