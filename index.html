@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cruzadinha: 10 páginas de palavras cruzadas diretas</title>
+<meta name="description" content="Dez páginas de palavras cruzadas diretas, de nível fácil, para jogar no navegador. Com dicas e respostas.">
+<meta name="theme-color" content="#1d6b3c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23fff' stroke='%23111' stroke-width='2' d='M1 1h30v30H1zM16 1v30M1 16h30'/%3E%3Cpath fill='%231d6b3c' d='M2 2h13v13H2z'/%3E%3Cpath d='M16 5l6 4-6 4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="#1">Cruzadinha</a>
+  <a id="irajuda" class="botao" href="#ajuda">Ajuda</a>
+  <button id="tema" class="botao" type="button">Modo escuro</button>
+  <nav id="abas" aria-label="Páginas"></nav>
+</header>
+
+<div id="jogo" class="jogo">
+  <main class="folha">
+    <h1 id="titulo" class="selo"></h1>
+    <div class="moldura" id="moldura"><div id="grade" class="grade" role="group" aria-label="Grade da cruzadinha"></div></div>
+    <p id="numero" class="numero"></p>
+  </main>
+
+  <section class="dock" id="dock" aria-label="Definição e teclado">
+    <div class="barra">
+      <button id="ant" class="seta" type="button" aria-label="Definição anterior">‹</button>
+      <div class="definicao" aria-live="polite">
+        <p id="def"></p>
+        <p id="info"></p>
+      </div>
+      <button id="dica" class="botao forte" type="button">Dica</button>
+      <button id="prox" class="seta" type="button" aria-label="Próxima definição">›</button>
+    </div>
+    <div id="teclado" class="teclado" aria-label="Teclado"></div>
+  </section>
+
+  <aside class="painel">
+    <p id="aviso" class="aviso" role="status"></p>
+    <div class="acoes">
+      <button id="verificar" class="botao" type="button">Verificar</button>
+      <button id="revelar" class="botao" type="button">Revelar letra</button>
+      <button id="ampliar" class="botao" type="button" aria-pressed="false">Ampliar grade</button>
+      <button id="limpar" class="botao" type="button">Limpar página</button>
+    </div>
+    <details id="dicas" class="dicas"><summary></summary><dl></dl></details>
+  </aside>
+</div>
+
+<main id="ajuda" class="ajuda" hidden></main>
+
+<noscript>Esta cruzadinha precisa de JavaScript para funcionar.</noscript>
+<script src="dados.js"></script>
+<script src="jogo.js"></script>
+</body>
+</html>

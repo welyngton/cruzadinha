@@ -1,0 +1,136 @@
+@font-face { font-family: "Archivo Narrow"; src: url(fontes/archivo-narrow-latin-500-normal.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "Archivo Narrow"; src: url(fontes/archivo-narrow-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  color-scheme: light;
+  --mesa: #dfe8dc; --papel: #fff; --tinta: #111; --fraca: #4c564e; --linha: #111;
+  --verde: #1d6b3c; --sobre-verde: #fff; --marca: #fff0a3; --foco: #ffd33d; --erro: #b3261e; --tecla: #fff;
+  --casa: 44px;
+}
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --mesa: #121714; --papel: #1d2420; --tinta: #eef2ee; --fraca: #a9b5ac; --linha: #76837a;
+  --verde: #7ccf98; --sobre-verde: #0d1a12; --marca: #4a4420; --foco: #8a6d00; --erro: #ff9d94; --tecla: #2b342f;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--mesa); color: var(--tinta); font: 500 17px/1.4 "Archivo Narrow", "Arial Narrow", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+h1, h2, h3, p, dl, dd { margin: 0; }
+button { font: inherit; color: inherit; touch-action: manipulation; }
+a { color: var(--verde); }
+:focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
+
+.topo { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px 8px; padding: 8px max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left)); }
+.marca { font-weight: 700; font-size: 26px; line-height: 1; color: var(--tinta); text-decoration: none; }
+#abas { grid-column: 1 / -1; display: flex; gap: 4px; }
+#abas a { flex: 1 1 0; min-width: 0; height: 40px; display: grid; place-items: center; position: relative; background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; color: var(--tinta); text-decoration: none; font-weight: 700; overflow: hidden; }
+#abas a::after { content: ""; position: absolute; left: 0; bottom: 0; height: 4px; width: var(--feito, 0%); background: var(--verde); }
+#abas a[aria-current] { background: var(--verde); color: var(--sobre-verde); }
+#abas a[aria-current]::after { background: var(--foco); }
+
+.botao { min-height: 40px; padding: 4px 14px; background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; font-weight: 700; cursor: pointer; }
+a.botao { display: grid; place-items: center; color: var(--tinta); text-decoration: none; }
+.botao[aria-current] { background: var(--verde); color: var(--sobre-verde); }
+.botao.forte { background: var(--verde); border-color: var(--verde); color: var(--sobre-verde); }
+.botao[aria-pressed="true"] { background: var(--marca); }
+.botao:disabled { opacity: .45; cursor: default; }
+
+/* ---------- folha e grade ---------- */
+.jogo { display: grid; grid-template-areas: "folha" "painel" "dock"; justify-content: center; grid-template-columns: minmax(0, 1fr); }
+.folha { grid-area: folha; min-width: 0; padding: 8px 6px 0; }
+.selo { width: max-content; max-width: 90%; margin: 0 auto -1px; padding: 2px 20px; background: var(--papel); border: 1.5px solid var(--linha); border-radius: 14px 14px 0 0; border-bottom: 0; font-size: 18px; font-weight: 700; text-align: center; }
+.moldura { overflow: auto; max-width: 100%; width: max-content; margin: 0 auto; border: 1.5px solid var(--linha); background: var(--papel); }
+.grade { display: grid; grid-template-columns: repeat(var(--colunas), var(--casa)); grid-auto-rows: var(--casa); width: max-content; }
+.numero { width: 44px; margin: -1px auto 0; background: var(--papel); border: 1.5px solid var(--linha); border-top: 0; border-radius: 0 0 14px 14px; text-align: center; font-weight: 700; font-size: 15px; }
+
+.casa { position: relative; min-width: 0; min-height: 0; border: 0 solid var(--linha); border-width: 0 1px 1px 0; }
+.casa.ultc { border-right: 0; } .casa.ultl { border-bottom: 0; }
+.letra { padding: 0; background: var(--papel); font-weight: 700; font-size: calc(var(--casa) * .62); line-height: 1; text-transform: uppercase; cursor: pointer; border-radius: 0; user-select: none; -webkit-user-select: none; }
+.letra.palavra { background: var(--marca); }
+.letra.atual { background: var(--foco); outline: 2px solid var(--tinta); outline-offset: -3px; }
+.letra.errada { color: var(--erro); text-decoration: line-through; }
+.letra.revelada { color: var(--verde); }
+.vazia { background: linear-gradient(to top right, transparent calc(50% - .8px), var(--linha) calc(50% - .8px) calc(50% + .8px), transparent calc(50% + .8px)); }
+.defs { display: flex; flex-direction: column; }
+.def { flex: 1 1 0; min-height: 0; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 1px 2px; border: 0; background: none; cursor: pointer; text-align: center; font-weight: 700; font-size: 8px; line-height: 1.02; hyphens: auto; -webkit-hyphens: auto; border-radius: 0; }
+.def > span { min-width: 0; max-width: 100%; overflow-wrap: break-word; }
+.def + .def { border-top: 1px solid var(--linha); }
+.def.ativa { background: var(--marca); }
+.fio { position: absolute; z-index: 1; width: calc(var(--casa) * .24); height: calc(var(--casa) * .24); fill: var(--tinta); stroke: var(--tinta); pointer-events: none; overflow: visible; }
+
+/* ---------- definição atual e teclado ---------- */
+.dock { grid-area: dock; position: sticky; bottom: 0; z-index: 5; min-width: 0; background: var(--mesa); border-top: 1.5px solid var(--linha); padding: 6px max(6px, env(safe-area-inset-right)) max(6px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)); }
+.barra { display: flex; align-items: center; gap: 6px; }
+.definicao { flex: 1; min-width: 0; min-height: 50px; display: flex; flex-direction: column; justify-content: center; }
+#def { font-weight: 700; font-size: 18px; line-height: 1.15; }
+#info { color: var(--fraca); font-size: 15px; line-height: 1.2; }
+.seta { width: 40px; height: 44px; flex: none; background: none; border: 0; font-size: 30px; line-height: 1; cursor: pointer; }
+.teclado { display: none; margin-top: 6px; gap: 6px; flex-direction: column; max-width: 620px; margin-inline: auto; }
+.teclado div { display: flex; justify-content: center; gap: 4px; }
+.teclado button { flex: 1 1 0; max-width: 60px; min-width: 0; height: 44px; padding: 0; background: var(--tecla); border: 1px solid var(--linha); border-radius: 5px; font-weight: 700; font-size: 20px; }
+.teclado button.larga { flex-grow: 1.6; max-width: 90px; font-size: 16px; }
+.teclado button:active { background: var(--foco); }
+@media (pointer: coarse) { .teclado { display: flex; } }
+
+/* ---------- painel ---------- */
+.painel { grid-area: painel; min-width: 0; padding: 12px; display: flex; flex-direction: column; gap: 12px; }
+.acoes { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.aviso { font-weight: 700; } .aviso:empty { display: none; }
+.dicas { background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; }
+.dicas summary { padding: 10px 14px; font-weight: 700; cursor: pointer; }
+.dicas dl { padding: 0 14px 6px; }
+.dicas dt { font-weight: 700; padding-top: 8px; border-top: 1px solid color-mix(in srgb, var(--linha) 25%, transparent); }
+.dicas dd { padding-bottom: 8px; color: var(--fraca); }
+
+/* ---------- telas largas: tablet, dobrável aberto, PC ---------- */
+@media (min-width: 640px) {
+  .jogo { grid-template-columns: max-content minmax(0, 380px); column-gap: 12px; grid-template-areas: "folha painel" "dock dock"; }
+  .folha { padding: 8px 0 12px 12px; }
+  .painel { padding-top: 42px; }
+}
+@media (min-width: 640px) and (orientation: landscape) {
+  .jogo { grid-template-areas: "folha dock" "folha painel"; grid-template-rows: auto 1fr; column-gap: 24px; grid-template-columns: max-content minmax(0, 420px); }
+  .dock { bottom: auto; top: 0; border-top: 0; border-bottom: 1.5px solid var(--linha); padding: 12px 12px 10px 0; margin-top: 28px; }
+  .painel { padding: 12px 12px 12px 0; }
+  .teclado button { height: 40px; }
+}
+@media (min-width: 1000px) and (pointer: fine) { #def { font-size: 24px; } #info { font-size: 17px; } }
+@media (orientation: landscape) and (max-height: 480px) { .dock { margin-top: 0; } }
+
+/* Dobráveis com a dobra na vertical: grade de um lado, definição e teclado do outro. */
+@media (horizontal-viewport-segments: 2) {
+  .jogo { grid-template-areas: "folha dock" "folha painel"; grid-template-rows: auto 1fr; justify-content: start;
+    grid-template-columns: env(viewport-segment-width 0 0) env(viewport-segment-width 1 0);
+    column-gap: calc(env(viewport-segment-left 1 0) - env(viewport-segment-right 0 0)); }
+  .folha { padding: 8px 6px 12px; }
+  .dock { bottom: auto; top: 0; border-top: 0; padding: 12px; margin-top: 0; }
+  .painel { padding: 12px; }
+}
+/* Dobra na horizontal (meio aberto na mesa): o teclado fica na metade de baixo. */
+@media (vertical-viewport-segments: 2) {
+  .jogo { grid-template-columns: minmax(0, 1fr); grid-template-areas: "folha" "painel" "dock"; }
+  .dock { min-height: env(viewport-segment-height 0 1); }
+}
+
+/* ---------- ajuda ---------- */
+.ajuda { max-width: 900px; margin: 12px auto; padding: 20px clamp(14px, 4vw, 40px) 40px; background: var(--papel); border-block: 1.5px solid var(--linha); }
+.ajuda h1 { font-size: 30px; line-height: 1.1; }
+.ajuda h2 { font-size: 23px; margin: 28px 0 8px; }
+.ajuda p, .ajuda li { max-width: 68ch; }
+.ajuda ul { margin: 8px 0; padding-left: 20px; } .ajuda li { margin: 6px 0; }
+.ajuda details { border: 1px solid var(--linha); border-radius: 4px; margin: 8px 0; }
+.ajuda summary { padding: 10px 14px; font-weight: 700; cursor: pointer; }
+.gabarito { display: grid; gap: 16px 28px; padding: 4px 14px 16px; }
+@media (min-width: 640px) { .gabarito { grid-template-columns: auto 1fr; } }
+.gabarito ul { list-style: none; margin: 0; padding: 0; }
+@media (min-width: 860px) { .gabarito ul { columns: 2; column-gap: 24px; } }
+.gabarito li { margin: 0 0 6px; break-inside: avoid; line-height: 1.25; }
+.mini { display: grid; grid-template-columns: repeat(var(--colunas), 26px); grid-auto-rows: 26px; width: max-content; height: max-content; border: 1.5px solid var(--linha); }
+.mini span { display: grid; place-items: center; font-weight: 700; font-size: 17px; line-height: 1; border: 0 solid var(--linha); border-width: 0 1px 1px 0; }
+.mini .n { background: var(--verde); }
+
+@media print {
+  :root { --mesa: #fff; --papel: #fff; --tinta: #000; --linha: #000; --marca: #fff; --foco: #fff; --casa: 21mm !important; }
+  .topo, .dock, .painel { display: none; }
+  .jogo { display: block; } .letra.atual { outline: 0; }
+}
