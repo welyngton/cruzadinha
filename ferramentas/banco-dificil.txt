@@ -1,0 +1,1402 @@
+# palavra|tema + nível (1 a 5)|definição|dica (opcional)|artigo da Wikipédia (opcional)
+# ---- 2 letras
+ar|sig3|Semblante, aparência
+ar|mus4|Melodia, em linguagem antiga
+ar|nat3|É 78% nitrogênio
+ás|sig3|Campeão em sua atividade
+ás|his4|Richthofen, o Barão Vermelho, na aviação
+pá|sig3|Hélice de moinho
+pá|nat4|Corte de carne do ombro do boi
+pé|art3|Unidade de medida do verso clássico
+pé|geo4|Cerca de 30 centímetros
+pé|sig3|Base, sustentáculo
+fé|sig3|Confiança absoluta
+fé|hum4|Virtude teologal, com esperança e caridade
+lá|mus3|Nota usada para afinar orquestras
+lá|sig3|Advérbio de lugar distante
+mi|mus4|Corda mais aguda do violão
+mi|mus3|Nota entre ré e fá
+ré|pol3|Acusada em um processo
+ré|mus4|Segundo grau da escala de dó
+dó|sig3|Piedade
+si|mus4|Nota representada pela letra B
+si|sig4|Pronome reflexivo tônico
+fá|mus4|Nota da clave usada pelo baixo
+ir|sig3|Verbo de "vou" e "fui"
+eu|hum4|"Penso, logo existo": quem pensa?
+eu|art4|Livro único de Augusto dos Anjos|É o pronome da primeira pessoa.
+tu|sig3|Pronome comum na fala gaúcha
+os|sig3|Artigo de "óculos"
+as|sig3|Artigo de "férias"
+um|sig3|Fator neutro da multiplicação
+no|sig3|Contração de preposição e artigo
+na|sig3|Contração feminina de lugar
+da|sig3|Contração que indica posse (fem.)
+do|sig3|Contração que indica posse (masc.)
+ao|sig3|Combinação de preposição e artigo
+em|sig3|Preposição de lugar
+ou|sig3|Conjunção alternativa
+ou|nat4|Operador lógico da disjunção
+se|sig3|Conjunção de "(?) chover, não vou"
+se|art4|Poema famoso de Kipling|É uma conjunção de condição.
+só|sig3|Unicamente
+nó|sig4|Ponto difícil de uma questão
+nó|nat4|Parte endurecida da madeira
+pó|sig3|"Do (?) vieste"
+pó|sig4|Estado a que se reduz o que foi moído
+ló|sig4|Lado do navio de onde sopra o vento|É também o nome de um pão bem fofo.
+Ló|hum4|Sobrinho de Abraão|A mulher dele virou estátua de sal.
+oi|sig3|Olá, na internet
+ai|art3|"(?) de ti, Copacabana", de Rubem Braga
+ui|sig3|Expressão de dor súbita
+eh|sig4|Interjeição para animar ou chamar
+ah|sig3|Expressa alívio ou alegria
+oh|sig3|Vocativo de espanto
+vi|sig3|Fui testemunha ocular
+li|sig3|Fiz a leitura
+li|geo5|Antiga medida chinesa de distância|Vale cerca de 500 metros. Duas letras.
+ri|sig3|Gargalhei
+ia|sig3|Dirigia-se a
+IA|nat3|O "cérebro" das máquinas (sigla)
+dá|sig3|Oferece
+vê|sig3|Percebe com os olhos
+vê|sig4|Letra de "vitória"
+lê|sig3|Interpreta a escrita
+má|sig3|Perversa
+nu|sig3|Despido
+nu|art4|"A Maja" de Goya, quanto ao traje
+cá|sig4|Bem perto de quem fala
+lã|sig3|Fibra do tricô
+rã|nat3|Parente lisa do sapo
+vã|sig3|Fútil (fem.)
+fã|sig3|Tiete
+SP|geo3|Estado da Rodovia dos Bandeirantes (sigla)
+RJ|geo3|Estado de Paraty (sigla)
+AC|geo4|Estado comprado da Bolívia em 1903 (sigla)
+AL|geo3|Estado dos Palmares históricos (sigla)
+AL|geo4|Estado natal de Graciliano Ramos (sigla)
+AM|geo3|Maior estado brasileiro (sigla)
+AP|geo4|Estado do Oiapoque (sigla)
+BA|geo3|Estado da Chapada Diamantina (sigla)
+CE|geo3|Estado de Jericoacoara (sigla)
+CE|geo4|Estado natal de José de Alencar (sigla)
+ES|geo3|Estado da moqueca capixaba (sigla)
+GO|geo3|Estado de Caldas Novas (sigla)
+GO|geo4|Estado de Cora Coralina (sigla)
+MA|geo3|Estado dos Lençóis (sigla)
+MA|geo4|Estado natal de Gonçalves Dias (sigla)
+MG|geo3|Estado natal de Drummond (sigla)
+MS|geo4|Estado desmembrado em 1977 (sigla)
+MT|geo3|Estado da Chapada dos Guimarães (sigla)
+PA|geo3|Estado da ilha de Marajó (sigla)
+PB|geo4|Estado natal de Ariano Suassuna (sigla)
+PB|geo3|Estado de Campina Grande (sigla)
+PE|geo3|Estado de Fernando de Noronha (sigla)
+PI|geo4|Estado da Serra da Capivara (sigla)
+PR|geo3|Estado de Foz do Iguaçu (sigla)
+RN|geo4|Estado de Mossoró (sigla)
+RO|geo4|Estado da ferrovia Madeira-Mamoré (sigla)
+RR|geo4|Estado do Monte Roraima (sigla)
+RS|geo3|Estado de Erico Verissimo (sigla)
+SC|geo3|Estado natal de Anita Garibaldi (sigla)
+SE|geo4|Menor estado do Brasil (sigla)
+TO|geo3|Estado do Jalapão (sigla)
+TO|geo4|Estado mais novo, criado em 1988 (sigla)
+pi|nat3|Número irracional do círculo
+pi|nat4|Décima sexta letra grega
+He|nat4|Gás nobre dos balões (símbolo)
+Na|nat4|Metal do sal de cozinha (símbolo)
+Au|nat4|Elemento de número atômico 79 (símbolo)
+Ag|nat4|Elemento de número atômico 47 (símbolo)
+Fe|nat4|Metal da hemoglobina (símbolo)
+Ca|nat4|Mineral dos ossos (símbolo)
+Ne|nat4|Gás dos letreiros luminosos (símbolo)
+Li|nat4|Metal das baterias de celular (símbolo)
+Al|nat4|Metal extraído da bauxita (símbolo)
+Ra|nat4|Elemento radioativo dos Curie (símbolo)
+Rá|his4|Divindade solar do Nilo
+Io|nat4|Satélite vulcânico joviano
+Io|art5|Jovem que Zeus transformou em novilha|Também é o nome de uma lua de Júpiter.
+Se|nat5|Selênio (símbolo)
+Si|nat4|Elemento dos chips (símbolo)
+Os|nat5|Ósmio (símbolo)
+Os|nat5|Um dos metais mais densos que há (símbolo)
+As|nat5|Arsênio (símbolo)
+Es|nat5|Einstênio (símbolo)|Homenageia um físico famoso.
+Am|nat5|Amerício (símbolo)
+Pa|nat5|Protactínio (símbolo)
+Pa|nat5|Unidade de pressão (símbolo)|É o pascal.
+Mt|nat5|Meitnério (símbolo)
+Mg|nat4|Magnésio (símbolo)
+Sc|nat5|Escândio (símbolo)
+Rn|nat5|Gás radônio (símbolo)
+Pr|nat5|Praseodímio (símbolo)
+Pb|nat4|Chumbo (símbolo)
+Er|nat5|Érbio (símbolo)
+Eu|nat5|Európio (símbolo)
+Ar|nat4|Argônio (símbolo)
+Te|nat5|Telúrio (símbolo)
+Ti|nat4|Titânio (símbolo)
+Ta|nat5|Tântalo (símbolo)
+La|nat5|Lantânio (símbolo)
+Ir|nat5|Irídio (símbolo)
+In|nat5|Índio, o elemento (símbolo)
+At|nat5|Astato (símbolo)
+No|nat5|Nobélio (símbolo)
+Ni|nat4|Níquel (símbolo)
+Co|nat4|Cobalto (símbolo)
+Cr|nat4|Cromo (símbolo)
+Mn|nat4|Manganês (símbolo)
+Sn|nat5|Estanho (símbolo)
+TV|pop3|Tela da sala (sigla)
+DJ|mus3|Alok, por profissão (sigla)
+ET|pop3|Ser de outro planeta (sigla)
+ET|geo5|Domínio da Etiópia na internet
+IT|geo5|Domínio da Itália na internet
+UE|pol3|Grupo que o Reino Unido deixou em 2020 (sigla)
+PM|pol3|Corporação do Bope (sigla)
+CD|mus3|Substituiu o vinil (sigla)
+LP|mus3|Bolachão (sigla)
+EP|mus4|Formato entre o single e o álbum (sigla)
+ti|sig3|Pronome de "para (?)"
+te|sig3|"Eu (?) amo"
+lo|sig4|Forma do pronome em "amá-(?)"
+la|sig4|Forma do pronome em "vê-(?)"
+me|sig3|"Não (?) deixes", pede Ne me quitte pas
+me|sig3|Pronome oblíquo da primeira pessoa
+às|sig3|Crase plural
+às|sig4|"(?) vezes"
+Pã|his4|Divindade da flauta e dos rebanhos
+Xá|his4|Reza Pahlevi, no Irã
+Sá|his4|Estácio de (?), fundador do Rio
+Sá|art5|(?)-Carneiro, amigo de Fernando Pessoa|O primeiro nome dele era Mário.
+mó|sig5|Pedra de moinho
+nô|art5|Teatro clássico japonês com máscaras
+gê|hum5|Tronco linguístico dos xavantes|Também se escreve com J.
+id|hum4|Reservatório das pulsões, em Freud
+Ea|his5|Deus mesopotâmico das águas
+Ur|his5|Cidade suméria de Abraão|Duas letras, no atual Iraque.
+Ur|his5|Cidade do zigurate, na Suméria
+# ---- 3 letras
+asa|sig3|Apêndice de caneca
+asa|geo4|(?) Sul, setor do Plano Piloto
+asa|mus3|"(?) Branca", hino de Luiz Gonzaga
+ave|nat3|Vertebrado de bico
+ave|sig4|Saudação romana a César
+ovo|nat4|Célula reprodutora fecundada
+ovo|sig3|Símbolo da Páscoa
+uva|nat3|Fruto da videira
+uva|nat4|Merlot ou cabernet
+Eva|hum3|Moradora do Éden
+Eva|his4|(?) Perón, a "mãe dos descamisados"
+Ana|his4|(?) Néri, pioneira da enfermagem no Brasil
+Ana|art3|(?) Terra, de "O Tempo e o Vento"
+Ana|art4|(?) Kariênina, de Tolstói
+Ada|art5|"(?) ou Ardor", romance de Nabokov
+ata|pol3|O secretário redige
+ata|nat4|Fruta-do-conde
+ato|pol4|O AI-5 foi um, institucional
+ato|sig3|Protesto público
+ama|sig4|Governanta, aia
+amo|sig4|Patrão, senhor da casa
+era|his3|Cristã ou Vargas
+era|nat4|Mesozoica ou cenozoica
+Eco|art4|Ninfa apaixonada por Narciso
+eco|nat3|Reverberação do grito na montanha
+oca|nat4|Porosa por dentro
+oca|hum3|Habitação xinguana
+oco|sig3|Sem miolo
+ora|sig4|Interjeição de impaciência
+rio|geo3|O São Francisco é um
+rio|geo4|Curso d'água perene
+ria|geo5|Vale fluvial invadido pelo mar|É comum na Galícia, na Espanha.
+mar|art3|"Ó (?) salgado", verso de Pessoa
+mar|geo3|O Cáspio é um, apesar de fechado
+mar|art4|O velho de Hemingway o enfrentou
+sol|his3|Divindade dos incas
+sol|geo4|Moeda do Peru
+sol|nat3|Anã amarela mais próxima
+sol|mus3|Clave que fica no início da partitura
+lua|his3|Armstrong pisou nela
+lua|nat3|Rege as marés
+Lua|pop3|Apelido de Luiz Gonzaga
+céu|hum3|O paraíso cristão
+sal|sig3|Tempero do mar
+sal|nat4|Produto de ácido com base
+mel|nat3|Néctar transformado
+gás|nat3|Matéria sem forma nem volume fixos
+gás|his4|Arma química da Primeira Guerra
+rei|his3|Arthur ou Luís XIV
+rei|sig4|Seu xeque-mate encerra o jogo
+lei|pol4|Dura (?), sed lex, em português
+lei|pol3|Projeto sancionado
+lei|nat4|Enunciado de Newton ou Kepler
+voz|mus3|Barítono, quanto ao timbre
+voz|hum4|Ativa ou passa, na gramática
+som|nat3|Onda que não se propaga no vácuo
+som|nat4|Tem altura, timbre e intensidade
+tom|mus4|Maior ou menor, na música
+tom|art3|Nuance de cor
+Rui|his3|(?) Barbosa, da Constituição de 1891
+rap|mus3|"Ritmo e poesia"
+rap|mus4|Gênero de Emicida
+pop|mus3|Gênero de Michael Jackson
+fim|sig3|Desfecho
+fim|sig4|Finalidade
+fio|sig3|Dental ou elétrico
+tia|art3|(?) Nastácia, do Sítio
+tio|pop3|Patinhas, para Donald
+pai|art3|"(?) contra Mãe", conto de Machado
+avó|pop3|Dona Benta, para Narizinho
+avô|sig3|Patriarca
+neo|sig4|Prefixo de "clássico" e "natal"
+Neo|pop3|O Escolhido, em "Matrix"
+Lia|hum4|Primeira mulher de Jacó
+ler|sig3|Hábito do bibliófilo
+ver|sig3|Presenciar
+dar|sig3|Presentear
+ser|hum4|Objeto da ontologia
+ser|hum3|"O (?) e o Nada", de Sartre
+ter|sig3|Ser dono de
+ter|hum4|"(?) ou Ser?", livro de Fromm
+rua|sig3|Logradouro
+rua|art4|"A (?) dos Cataventos", de Quintana
+nua|art3|A Vênus de Botticelli
+sua|sig3|Transpira
+seu|sig3|Tratamento informal antes do nome
+teu|sig3|Possessivo gaúcho
+ela|sig3|Pronome para a rainha
+ele|sig3|Terceira pessoa
+ali|sig3|Não tão longe
+Ali|his4|Genro de Maomé
+nós|mus3|"(?) Vamos Invadir Sua Praia", do Ultraje
+nós|sig4|Laços do marinheiro
+vós|hum3|Pronome da forma verbal "estais"
+uns|sig3|Artigo indefinido plural
+por|sig3|Preposição de causa ou meio
+pôr|sig3|Colocar
+que|sig3|Conjunção integrante mais comum
+não|sig3|Resposta do vetador
+sim|sig3|Resposta dos noivos
+mas|sig3|Conjunção adversativa
+mal|art3|"As Flores do (?)", de Baudelaire
+mal|sig3|Enfermidade
+bem|sig3|Patrimônio
+mês|sig3|Período lunar aproximado
+ano|nat4|365 dias, 5 horas e 48 minutos, em média
+ano|sig3|Prazo do imposto de renda
+dia|sig3|Vinte e quatro horas
+paz|his3|Prêmio Nobel de Mandela
+paz|his4|A Romana durou dois séculos
+luz|nat4|É onda e partícula
+luz|geo3|Paris, a cidade-(?)
+cor|nat4|Percepção de um comprimento de onda
+cão|sig3|Peça que bate na espoleta da arma
+cão|art4|Argos, para Ulisses
+pão|his3|(?) e circo, política romana
+pão|hum3|Símbolo do corpo de Cristo
+mão|art3|A de Adão quase toca a de Deus, na Sistina
+mão|geo4|Sentido do trânsito
+chá|his3|Lançado ao mar em Boston, em 1773
+boi|nat3|Touro castrado
+rim|nat4|Órgão dos néfrons
+íon|nat4|Cátion ou ânion
+ira|sig4|Cólera
+ira|art4|A de Aquiles abre a "Ilíada"
+IRA|his4|Grupo armado de Belfast (sigla)
+ONU|pol3|Organização do Conselho de Segurança (sigla)
+OMS|nat3|Declarou a pandemia em 2020 (sigla)
+SUS|pol3|Criado pela Constituição de 1988 (sigla)
+STF|pol3|Tribunal de onze ministros (sigla)
+CLT|his3|Leis da carteira assinada (sigla)
+MPB|mus3|Gênero dos festivais dos anos 60 (sigla)
+DNA|nat4|Dupla hélice de Watson e Crick (sigla)
+RNA|nat4|Ácido nucleico com uracila (sigla)
+RNA|nat3|Mensageiro das vacinas modernas (sigla)
+OEA|pol4|Organização com sede em Washington (sigla)
+ABL|art4|Tem 40 cadeiras de imortais (sigla)
+USP|hum3|Universidade do Butantã (sigla)
+UTI|nat3|Setor crítico do hospital (sigla)
+DST|nat4|Antigo nome das ISTs (sigla)
+INSS|pol3|Paga aposentadorias (sigla)
+IPTU|pol3|Imposto sobre imóvel urbano (sigla)
+ISS|nat4|Estação espacial em órbita (sigla)
+ISS|pol5|Imposto municipal sobre serviços (sigla)
+OAB|pol3|Ordem dos advogados (sigla)
+OVNI|pop3|Mistério de Roswell (sigla)
+FMI|pol3|Fundo que socorre países em crise (sigla)
+TSE|pol3|Tribunal das eleições (sigla)
+PIB|pol3|Soma das riquezas de um país (sigla)
+AI|his4|Ato da ditadura (sigla)|O quinto fechou o Congresso.
+DOI|his5|Órgão de repressão ao lado do Codi (sigla)
+URSS|his4|País de Gagarin (sigla)
+aço|nat4|Superman é o homem de (?)
+aro|sig3|Parte da roda ou dos óculos
+aro|sig4|Armação circular
+rol|sig3|Relação, listagem
+rum|sig4|Destilado do mojito
+rum|mus5|Maior dos três atabaques do candomblé|Os outros dois são rumpi e lé.
+elo|sig3|Cada argola da cadeia
+ego|hum4|Mediador entre o id e a realidade
+réu|pol4|Sentado no banco, espera a sentença
+via|sig3|Cópia de documento
+via|his4|(?) Ápia, estrada romana
+aia|his4|Dama de companhia
+aia|pop3|Offred, em "O Conto da (?)"
+Aia|pop3|"O Conto da (?)", série distópica
+Ira|mus4|Banda de "Envelheço na Cidade"
+alo|sig5|Prefixo que significa "outro"|Aparece em alopatia.
+elã|sig4|Entusiasmo, ímpeto
+afã|sig4|Ânsia, empenho
+clã|hum3|Família ampla escocesa
+clã|hum4|Grupo de parentesco com ancestral comum
+imã|hum4|Líder religioso muçulmano
+ímã|nat3|Tem dois polos inseparáveis
+rês|nat4|Cabeça de gado
+rés|sig5|(?) do chão, pavimento térreo
+tez|sig4|Pele do rosto
+tez|sig5|Cútis
+voo|nat3|Deslocamento do albatroz
+vau|geo5|Trecho raso onde se atravessa o rio
+foz|geo3|Estuário ou delta
+foz|geo4|Desembocadura
+ás|sig4|Exímio
+mor|sig5|Forma reduzida de "maior", em altar-(?)
+nau|his3|Embarcação de Cabral
+nau|his4|Catarineta, na tradição marítima
+nau|his4|Embarcação maior que a caravela
+sax|mus3|Instrumento de John Coltrane, abreviado
+lar|sig3|Lareira, por extensão
+jus|pol5|Fazer (?) a: merecer
+sul|geo3|Direção oposta ao setentrião
+sul|geo4|Austral
+paz|sig3|Bandeira branca
+tio|geo3|(?) Sam, símbolo dos EUA
+uni|sig4|Prefixo de "celular"
+boa|nat4|Serpente constritora
+usa|sig3|Emprega
+usa|sig3|Traja
+usar|sig3|Fazer uso de
+ria|sig4|Zombava
+rir|sig3|"(?) é o melhor remédio"
+ali|sig4|Naquele ponto
+pio|nat3|Som do pintinho
+pio|nat4|Voz da coruja
+Pio|his4|Nome de doze papas
+Pio|his4|(?) XII, papa durante a Segunda Guerra
+nem|sig3|E não
+nem|sig4|Conjunção aditiva negativa
+aos|sig3|Combinação de preposição e artigo plural
+nos|sig3|Contração plural de lugar
+das|sig3|Contração feminina plural
+dos|sig3|Contração masculina plural
+mel|hum4|Alimento de João Batista, com gafanhotos
+Leo|nat4|Constelação do leão, em latim
+ura|nat5|Larva do berne
+uru|nat5|Ave terrestre da mata
+uru|hum5|Cesto indígena com alça
+olé|sig3|Grito de tourada
+oba|sig3|Interjeição de alegria
+Obá|hum5|Orixá, uma das esposas de Xangô
+opa|sig3|Interjeição de quem tropeça
+opa|hum5|Capa sem mangas das irmandades
+ops|sig3|Expressão de deslize
+upa|sig4|Voz para animar a montaria
+ufa|sig3|Interjeição de alívio
+eis|sig3|Aqui está
+eis|sig4|Pilatos: "(?) o homem"
+ente|hum4|Aquilo que é, na filosofia
+ente|sig3|Pessoa querida: (?) querido
+gel|sig3|Fixador de cabelo
+gol|pop3|Pelé fez mais de mil
+sós|sig3|A (?), sem companhia
+sós|sig4|Desacompanhados
+nus|art3|Os corpos de Rubens
+nus|sig4|Despojados
+rés|pol4|Mulheres acusadas
+fãs|pop3|Seguem o ídolo
+lãs|sig3|Novelos do tricô
+ais|sig3|Lamentos
+ais|sig4|Gemidos
+sãs|sig3|Com saúde (fem.)
+pás|sig3|Partes do ventilador
+nós|geo4|Medem a velocidade do vento no mar
+réis|his3|Moeda antiga do Brasil, plural
+anu|nat4|Ave preta de cauda longa
+Anu|his5|Deus sumério do céu
+aba|sig3|Borda do chapéu
+aba|geo4|Sopé, encosta da serra
+Abu|his5|(?) Simbel, templo de Ramsés II
+abc|sig3|Alfabeto; noções iniciais
+ABC|geo3|Região industrial paulista (sigla)
+Avó|art3|Chapeuzinho foi visitá-la
+Noé|hum3|Salvou os animais do dilúvio
+Noé|hum4|Pai de Sem, Cam e Jafé
+Sem|hum5|Filho de Noé, ancestral dos semitas
+sem|sig3|Preposição de ausência
+com|sig3|Preposição de companhia
+tão|sig3|Advérbio de intensidade
+são|sig4|Hígido
+vão|sig3|O do Masp é livre
+vão|sig4|Inútil
+mim|sig3|Pronome depois de "para", sem verbo
+mim|sig4|Oblíquo tônico da primeira pessoa
+vil|sig3|Desprezível
+vil|sig4|Abjeto
+vis|sig4|Infames
+mil|sig3|Quilo, como prefixo, significa isto
+mil|art3|"As (?) e Uma Noites"
+elo|hum4|Conexão
+Elo|sig4|Conexão, liame
+lis|his4|Flor da realeza francesa
+lis|nat4|Lírio, na heráldica
+sir|his3|Título de Paul McCartney
+sir|his4|Tratamento de cavaleiro inglês
+tal|sig3|Semelhante
+tal|sig4|Pai e filho: (?) qual
+til|sig3|Sinal de "maçã"
+til|sig4|Sinal que nasaliza a vogal
+til|art5|Romance regionalista de Alencar
+vez|sig3|Ocasião
+vez|sig4|Turno
+noz|nat3|Fruta seca do Natal
+noz|nat4|Semente que lembra um cérebro
+giz|sig3|Material da lousa
+fez|his5|Chapéu cônico turco com borla
+fez|sig3|Realizou
+Fez|geo5|Cidade imperial do Marrocos
+tez|sig4|Epiderme facial
+fiz|sig3|Realizei
+dor|sig3|O analgésico alivia
+dor|sig4|Sofrimento
+dor|art4|"Chega a fingir que é (?)", de Pessoa
+Thor|his4|Deus nórdico do martelo Mjölnir
+ror|sig5|Grande quantidade
+rir|sig4|Zombar
+sic|sig5|"Assim mesmo", em citações
+bis|sig4|Duas vezes
+bar|sig3|Unidade de pressão ou botequim
+rei|art4|Édipo ou Lear
+rei|art3|Lear, de Shakespeare
+Uri|geo5|Cantão suíço de Guilherme Tell
+Ali|pop4|(?) Babá, dos quarenta ladrões
+ode|art3|Poesia que exalta
+ode|art4|Píndaro compôs várias
+Ode|art4|"(?) à Alegria", de Schiller
+ori|hum5|Cabeça, em iorubá|Três letras. Começa com O.
+ogã|hum5|Cargo masculino do candomblé
+ebó|hum5|Oferenda aos orixás
+ilê|mus4|(?) Aiyê, bloco afro de Salvador
+Exu|hum4|Senhor das encruzilhadas
+zen|hum3|Tranquilo, sereno
+Tao|hum5|"Caminho", na filosofia de Lao-Tsé
+# ---- 4 letras
+arar|sig4|Lavrar
+amar|sig3|Verbo intransitivo, segundo Mário de Andrade
+amor|art3|"(?) é fogo que arde sem se ver"
+amor|art4|"O (?) nos Tempos do Cólera"
+alar|sig4|Içar com cabo, na marinha
+atar|sig4|Prender com nó
+aura|sig4|Halo que envolve alguém
+aura|hum5|Conceito de Benjamin sobre a obra de arte
+aval|pol4|Garantia de pagamento
+aves|nat3|Classe do pinguim
+avos|nat5|Frações: "dois doze (?)"
+avós|sig3|Pais dos pais
+azul|art3|Fase de Picasso anterior à rosa
+azul|sig3|Cor da safira
+ácer|nat5|Árvore da folha da bandeira do Canadá
+ágio|pol4|Valor cobrado acima do preço
+ágil|sig3|Lépido
+alma|hum4|Psique
+alma|art4|"Tudo vale a pena se a (?) não é pequena"
+alva|sig4|Branca
+alvo|sig3|Mira do arqueiro
+alto|sig3|De estatura elevada
+aloe|nat4|(?) vera, a babosa
+alga|nat4|Vegetal do sushi
+alce|nat4|Maior dos cervídeos
+Alpe|geo5|Cada montanha da cadeia europeia
+amém|hum3|Assim seja
+amém|hum4|Palavra final da prece
+anão|pop3|Zangado, para Branca de Neve
+ânsia|sig4|Aflição
+anjo|hum3|Gabriel, na Anunciação
+anil|sig4|Corante azul
+anil|art3|Azul do céu, na poesia
+ânus|nat4|Extremidade final do intestino
+apto|sig4|Idôneo para a função
+Apis|his5|Touro sagrado do Egito
+Aral|geo4|Antigo grande lago dividido entre dois países
+arca|sig4|Baú grande
+arco|mus4|Acessório do violoncelista
+arco|his4|O do Triunfo homenageia Napoleão
+área|nat3|Base vezes altura, no retângulo
+Ares|his4|Pai de Rômulo, na versão grega
+ária|mus4|"La donna è mobile", por exemplo
+arte|art4|Ela "não reproduz o visível", segundo Klee
+asco|sig4|Nojo
+Asti|geo5|Cidade italiana do espumante
+Atol|geo4|(?) das Rocas, reserva brasileira
+atol|geo4|Recife circular
+ator|art3|Paulo Autran, por exemplo
+átrio|nat4|Câmara superior do coração
+Aton|his5|Disco solar cultuado por Akhenaton
+auge|sig3|Apogeu
+aula|sig3|Lição
+baía|geo3|Reentrância da costa
+baile|his4|O da Ilha Fiscal foi o último do Império
+Baal|his5|Divindade cananeia
+Bach|mus4|Autor dos "Concertos de Brandemburgo"
+beta|nat3|Segunda letra grega
+beta|nat4|Versão de teste do programa
+bile|nat4|Líquido produzido pelo fígado
+boca|geo4|Abertura de vulcão
+bode|nat3|(?) expiatório, que leva a culpa
+bote|sig3|Investida da cobra
+bula|nat3|Papel que acompanha o remédio
+bula|his4|Documento papal
+Buda|hum4|Sidarta Gautama
+cabo|geo4|O da Boa Esperança era o das Tormentas
+cais|geo3|Plataforma do porto
+Caos|art5|Origem de tudo, em Hesíodo
+caos|sig3|Confusão geral
+cela|pol3|Quarto do preso
+cela|hum4|Quarto do monge
+cena|art4|Subdivisão do ato
+ceia|art3|Obra de Leonardo: "A Última (?)"
+Cid|art4|El (?), herói espanhol
+Cila|art5|Monstro diante de Caríbdis|Aparece na "Odisseia".
+cisma|his4|O do Oriente dividiu a Igreja em 1054
+Clio|art5|Musa da história|Também é nome de carro francês.
+coro|art4|Comenta a ação na tragédia grega
+cota|pol3|Reserva de vagas
+Creta|his4|Ilha do Minotauro
+crer|hum3|Ter fé
+cruz|hum3|Símbolo do cristianismo
+Dalí|art4|Autor de "A Persistência da Memória"
+dano|sig3|Prejuízo
+Davi|hum3|Venceu Golias
+Davi|art4|Estátua de Michelangelo em Florença
+data|sig3|Consta no cheque
+dado|his4|"A sorte está lançada": o objeto lançado
+dedo|nat4|Tem falanges
+Dido|art5|Rainha de Cartago, amada por Eneias
+dote|his3|Bens levados pela noiva
+doar|sig3|Dar de graça
+dólmã|sig4|Casaco do chef
+duna|geo4|Formação eólica
+duplo|sig3|Dobrado
+eixo|nat4|O das abscissas é horizontal
+Eça|art4|Autor de "O Primo Basílio"
+Éden|hum3|Paraíso de Adão
+Édipo|art3|Decifrou o enigma da Esfinge
+Édipo|hum3|Complexo descrito por Freud
+edil|pol5|Vereador
+édito|his5|Ordem do rei ou imperador
+elmo|his4|Proteção para a cabeça do cavaleiro
+Elba|geo5|Ilha do primeiro exílio de Napoleão
+Elba|mus3|(?) Ramalho, cantora paraibana
+Elis|mus4|Voz de "Como Nossos Pais"
+Elói|hum5|Santo padroeiro dos ourives
+emir|his4|Chefe do Catar
+Emil|hum5|(?) Cioran, filósofo do pessimismo
+ente|hum5|Ser concreto, para Heidegger
+epos|art5|Poema épico, em grego
+erê|hum5|Espírito infantil do candomblé
+ermo|sig4|Lugar deserto
+Eros|hum4|Pulsão de vida, em Freud
+Eros|art4|Amado de Psiquê
+erro|hum4|Falsidade, na teoria do conhecimento
+Esaú|hum4|Trocou a primogenitura por lentilhas
+Esaú|art4|"(?) e Jacó", de Machado
+esmo|sig4|A (?), ao acaso
+Etna|geo4|Vulcão perto de Catânia
+étnico|hum4|Relativo a um povo
+éter|nat4|Anestésico antigo
+éter|nat5|Meio hipotético da luz no século 19
+êxodo|hum3|Segundo livro da Bíblia
+êxodo|geo4|(?) rural, ida do campo à cidade
+êxito|sig3|Sucesso
+fado|sig5|Destino
+fado|mus4|Gênero de Mariza e Carlos do Carmo
+falo|sig4|Digo
+faro|nat3|Olfato do cão
+Faro|geo5|Capital do Algarve
+Fidel|his3|(?) Castro
+fiel|sig3|Ponteiro da balança
+foro|pol4|(?) privilegiado, de autoridades
+foca|sig4|Jornalista novato
+fosso|his4|Cercava o castelo
+fuga|mus4|Forma contrapontística de Bach
+fulo|sig4|Muito zangado
+Gaia|art4|Terra, na mitologia grega
+gala|sig4|Traje de festa
+Galeno|nat5|Médico grego de Pérgamo
+gene|nat4|Mendel chamou-o de "fator"
+gesso|art4|Material de molde e escultura
+Goya|art4|Autor de "Os Fuzilamentos de 3 de Maio"
+grau|nat3|Unidade de temperatura ou ângulo
+gula|hum3|Pecado do comilão
+Gula|hum4|Pecado capital à mesa
+Gana|geo4|Ex-colônia inglesa livre desde 1957
+Hades|art4|Senhor do mundo dos mortos
+halo|nat4|Anel luminoso em volta da Lua
+Hera|art4|Perseguia as amantes do marido divino
+hera|nat4|Trepadeira dos muros
+hertz|nat4|Unidade de frequência
+hiato|hum4|Encontro de vogais em sílabas separadas
+hidra|art4|Monstro de Lerna
+Homero|art4|Autor da "Odisseia"
+Hugo|art4|Victor, de "Os Miseráveis"
+Iago|art4|Alferes que engana o Mouro de Veneza
+ícone|art4|Pintura sacra bizantina
+ídolo|hum4|Imagem adorada
+idos|his5|César morreu nos de março
+Iêmen|geo4|País no sul da Península Arábica
+igual|sig3|Idêntico
+ilha|geo4|Marajó ou Creta
+imo|sig5|Âmago
+Inês|his4|(?) de Castro, a rainha morta
+Inês|art4|"A Farsa de (?) Pereira", de Gil Vicente
+inox|nat4|Tipo de aço que não enferruja
+Íon|art5|Diálogo de Platão sobre o rapsodo
+íons|nat4|Partículas da solução eletrolítica
+Irã|geo4|País da Revolução dos Aiatolás
+Iraque|geo4|País entre o Tigre e o Eufrates
+Íris|art4|Mensageira dos deuses gregos
+iscar|sig4|Preparar o anzol
+Ísis|his4|Mãe de Hórus
+isto|sig3|Pronome para o que está na mão
+Ítaca|art4|Ilha de Ulisses
+item|sig4|Artigo de um regulamento
+jade|nat4|Pedra verde apreciada na China
+Jade|pop3|Heroína da novela "O Clone"
+Jacó|hum4|Pai das doze tribos
+Jeca|art3|(?) Tatu, de Lobato
+Jó|hum4|Personagem bíblico da paciência
+Judas|hum3|Traiu por trinta moedas
+jugo|sig4|Dominação
+juro|pol3|Custo do empréstimo
+Kant|hum4|Autor do imperativo categórico
+Kiev|geo3|Capital da Ucrânia
+lago|geo4|Baikal, o mais profundo
+lapso|sig4|Deslize da memória
+Laio|art5|Pai de Édipo
+laico|pol4|Estado sem religião oficial
+lava|geo3|Magma na superfície
+leal|sig4|Que honra compromissos
+Leda|art5|Seduzida por Zeus em forma de cisne
+lema|pol4|"Ordem e Progresso", por exemplo
+leme|sig3|Governa o barco
+Lenin|his4|Líder bolchevique
+Lear|art4|Rei traído pelas filhas
+Lete|art5|Rio do esquecimento, no Hades
+libra|pol3|Moeda britânica
+lide|pol5|Demanda judicial
+lide|art5|Abertura da notícia
+lido|sig3|Que se leu
+lira|art4|Tomás Antônio Gonzaga dedicou-a a Marília
+Lira|nat5|Constelação da estrela Vega
+lide|sig5|Labuta
+loa|sig5|Discurso de louvor
+lobo|hum4|"O homem é o (?) do homem"
+Loki|his4|Trapaceiro da mitologia nórdica
+lona|sig3|Cobertura do circo
+loas|art5|Versos em louvor de santos
+lume|sig4|Fogo, luz
+lupa|sig3|Lente de Sherlock Holmes
+lutar|sig3|Combater
+luto|sig3|Período após a morte de alguém
+luxo|sig3|Ostentação
+maca|nat3|Leito com rodas
+mapa|geo4|Produto do cartógrafo
+Mali|geo4|País do rio Níger e de Bamaco
+mamute|nat3|Elefante peludo extinto
+Marx|hum4|Parceiro intelectual de Engels
+maná|hum4|Alimento caído do céu no deserto
+mana|sig3|Irmã, com carinho
+manto|sig3|Veste do rei
+meio|sig3|Metade
+Meca|hum4|Cidade natal de Maomé
+meta|art4|Prefixo de "linguagem" e "física"
+Midas|art4|Transformava tudo em ouro
+mira|sig3|Pontaria
+miro|sig4|Aponto para o alvo
+mito|hum4|Objeto de estudo de Lévi-Strauss
+mito|art4|Prometeu é um
+moda|nat4|Valor mais frequente, em estatística
+modo|hum4|Indicativo ou subjuntivo
+modo|mus5|Dórico ou frígio
+mofo|nat3|Fungo da parede úmida
+Moema|art5|Índia que morre nadando, no "Caramuru"
+moer|sig3|Triturar
+moto|sig3|Veículo de duas rodas
+mote|art4|Verso que a glosa desenvolve
+mote|sig4|Tema, lema
+muda|nat3|Planta jovem
+mudo|pop3|Cinema de Chaplin, no início
+muro|his4|O das Lamentações fica em Jerusalém
+musa|art4|Calíope ou Euterpe
+nabo|nat3|Raiz comestível
+Narciso|art4|Apaixonou-se pelo próprio reflexo
+nata|sig4|A elite: a (?) da sociedade
+nato|sig3|Talento de nascença: (?)
+nave|art5|Espaço central da igreja
+Nero|his4|Último imperador da dinastia júlio-claudiana
+neta|sig3|Filha da filha
+neto|sig3|Filho do filho
+Nice|geo4|Cidade da Riviera Francesa
+Nilo|geo4|Nasce perto do lago Vitória
+nojo|sig5|Luto, em linguagem antiga
+nora|hum5|Rute, para Noemi
+Nora|art5|Protagonista de "Casa de Bonecas"
+norma|hum4|(?) culta, variedade formal da língua
+Norma|mus5|Ópera de Bellini
+nume|art5|Divindade, na poesia
+nuca|nat3|Parte de trás do pescoço
+nulo|sig3|Voto sem valor
+obus|his5|Peça de artilharia de tiro curvo
+ocre|art4|Pigmento de terra amarelada
+óbvio|sig3|Evidente
+Odin|his4|Deu um olho pela sabedoria
+ogiva|art4|Arco pontudo do gótico
+ogro|art4|Gigante devorador dos contos de fada
+olmo|nat5|Árvore também chamada ulmeiro
+ônix|nat4|Pedra preta de joias
+ônus|pol4|(?) da prova, encargo de quem acusa
+opala|nat4|Pedra de reflexos irisados
+opor|sig4|Contrapor
+orar|hum4|Falar com Deus
+orbe|sig5|Globo, mundo
+orca|nat3|Baleia assassina
+Orfeu|art3|Desceu ao inferno por Eurídice
+orla|geo3|Beira-mar
+Osíris|his4|Juiz dos mortos no Egito
+osmose|nat4|Passagem de água por membrana
+Otto|his4|(?) von Bismarck, chanceler
+ouro|his4|Metal do ciclo mineiro
+ovil|nat5|Curral de ovelhas
+paio|sig4|Embutido da feijoada
+pajé|hum3|Curandeiro indígena
+Pã|art4|Deus de pés de cabra
+Pará|geo4|Maior produtor de açaí
+pária|hum5|Excluído do sistema de castas
+parco|sig5|Escasso, frugal
+parto|nat3|Nascimento
+pavio|sig3|Parte da vela que queima
+pauta|mus4|Conjunto de cinco linhas
+pejo|sig5|Vergonha
+pele|nat4|Epiderme e derme
+pena|pol3|Castigo previsto em lei
+pena|art4|Instrumento de escrita antigo
+Peru|geo4|País do lago Titicaca e de Vargas Llosa
+peso|nat4|Massa vezes gravidade
+pífio|sig4|Reles, sem valor
+Pisa|geo4|Cidade natal de Galileu
+plebe|his4|Povo, na Roma antiga
+poda|nat3|Corte de galhos
+polo|geo4|Amundsen chegou ao Sul em 1911
+polo|mus5|Canto flamenco
+pólis|his4|Cidade-Estado grega
+poro|nat3|Orifício da pele
+Prado|art4|Museu de "As Meninas"
+prece|hum3|Oração
+probo|sig5|Honesto, íntegro
+prol|sig4|Em (?) de: a favor de
+Proust|art5|Autor de "Em Busca do Tempo Perdido"
+puma|nat3|Onça-parda
+quark|nat5|Componente do próton
+quilo|nat3|Mil gramas
+raio|nat4|Metade do diâmetro
+raia|nat4|Peixe achatado
+raiz|nat4|A quadrada de 81 é 9
+raiz|hum4|Morfema que contém o sentido da palavra
+rajá|his4|Príncipe indiano
+ramo|nat4|A botânica é um, na biologia
+Ravel|mus4|Compositor do "Bolero"
+real|hum4|Registro de Lacan, com simbólico e imaginário
+relé|nat5|Interruptor eletromagnético
+Reno|geo4|Rio da Lorelei
+reto|nat3|Ângulo de 90 graus
+réu|art4|Meursault, em "O Estrangeiro"
+rima|art4|Consoante ou toante
+rito|hum4|O de passagem marca mudança de status
+rixa|sig3|Briga
+roca|art3|Bela Adormecida furou o dedo nela
+Roma|his4|Cidade das sete colinas
+Romeu|art3|Amado de Julieta
+rota|his4|A da Seda ligava China e Europa
+rubi|nat3|Pedra preciosa vermelha
+ruga|nat3|Marca da idade
+rubro|sig4|Vermelho vivo
+rude|sig3|Grosseiro
+ruir|sig4|Desabar
+Rute|hum4|Bisavó de Davi
+saga|art4|Narrativa épica islandesa
+sagaz|sig3|Perspicaz
+Safo|art5|Poeta grega de Lesbos
+sari|hum4|Traje da indiana
+Saul|hum4|Primeiro rei de Israel
+Sena|geo4|Rio da ilha de São Luís, em Paris
+selo|his4|O olho de boi, de 1843, foi um
+sépia|art4|Tom das fotos antigas
+Sião|geo4|Antigo nome da Tailândia
+sigma|nat5|Letra grega do somatório
+Simón|his4|(?) Bolívar, o Libertador
+sina|sig4|Fado
+sino|art4|"Por Quem os (?)s Dobram"
+siso|nat3|Dente do juízo
+soez|sig5|Vil, reles
+Sófia|geo5|Capital da Bulgária
+soja|nat3|Grão do tofu
+solo|nat4|Objeto da pedologia
+soneto|art3|Poema de catorze versos
+sonso|sig3|Falso ingênuo
+suco|sig3|Bebida de fruta
+Suez|geo4|Canal entre o Mediterrâneo e o mar Vermelho
+Suíça|geo3|País dos cantões
+sumo|sig4|Supremo
+Tales|hum4|Filósofo de Mileto
+tango|mus4|Gênero de Piazzolla
+Tasso|art5|Autor de "Jerusalém Libertada"
+teia|art4|Trabalho desfeito por Penélope
+Tebas|his4|Cidade de Édipo
+tear|his4|Máquina atacada pelos ludistas
+teor|sig4|Conteúdo
+Teseu|art4|Venceu o Minotauro
+tese|hum4|Vem antes da antítese e da síntese
+Tejo|geo4|Rio de Toledo e Lisboa
+tília|nat5|Árvore de chá calmante
+tino|sig4|Juízo, prudência
+toga|his3|Traje dos senadores romanos
+toga|pol3|Veste do juiz
+Togo|geo4|Vizinho do Benim
+tomo|art4|Cada volume
+topázio|nat4|Pedra amarela de Ouro Preto
+Tosca|mus4|Ópera de Puccini
+totem|hum4|Emblema sagrado de um clã
+tribo|hum4|As de Israel eram doze
+trégua|his4|Cessar-fogo temporário
+Troia|art4|Cidade de Heitor e Páris
+tufo|geo5|Rocha de cinza vulcânica
+tule|sig4|Tecido do véu
+Turim|geo4|Cidade do Santo Sudário
+turvo|sig4|Opaco, sem transparência
+ufano|sig5|Orgulhoso
+úlcera|nat4|Ferida no estômago
+Ulisses|art4|Voltou a Ítaca após vinte anos
+unção|hum4|Aplicação de óleo sagrado
+Ural|geo4|Rio na fronteira entre Europa e Ásia
+urdir|sig4|Tramar
+urna|his4|Vaso para cinzas
+Uruk|his5|Cidade de Gilgamesh
+usura|pol4|Cobrança de juros abusivos
+utopia|hum4|"Lugar nenhum", em grego
+vate|art5|Poeta, profeta
+vaso|nat4|Artéria ou veia
+Vega|nat5|Estrela mais brilhante da Lira
+veia|nat4|A jugular é uma
+veio|nat4|Filão de minério
+veio|sig3|Chegou
+Vênus|art4|A de Milo não tem braços
+verve|sig5|Brilho no falar
+véu|sig3|Cobre o rosto da noiva
+veto|pol4|Direito de cinco membros da ONU
+viga|sig4|Trave
+Viena|geo3|Capital da Áustria
+viés|hum4|Tendência que distorce a análise
+voto|pol4|O feminino veio em 1932, no Brasil
+voto|hum4|O de pobreza é feito pelo frade
+Volga|geo4|Maior rio da Europa
+Wagner|mus4|Autor de "O Anel do Nibelungo"
+xeique|his4|Chefe árabe
+xale|sig3|Agasalho dos ombros
+zelo|sig3|Cuidado
+zinco|nat4|Metal que galvaniza
+Zeus|art4|Filho de Cronos
+zênite|nat4|Ponto mais alto do céu
+zero|nat4|O absoluto equivale a -273 graus Celsius
+Zola|art4|Autor de "Germinal"
+Zumbi|his4|Morto em 20 de novembro de 1695
+zoar|sig3|Caçoar
+# ---- 5 letras ou mais
+ábaco|nat3|Calculadora de contas
+ábaco|nat4|Instrumento de cálculo antigo
+abade|hum4|Superior do mosteiro
+abalo|geo3|Tremor
+ácaro|nat4|Aracnídeo da poeira
+acaso|sig3|Eventualidade
+ácido|nat4|Substância de pH menor que 7
+adaga|his4|Arma branca curta
+afeto|hum3|Carinho
+ágora|his4|Praça da pólis
+agora|sig3|Neste momento
+aguda|sig4|Pontiaguda
+algoz|his4|Carrasco
+amigo|art4|"(?) da onça", falso companheiro
+ânimo|sig3|Disposição
+antro|sig4|Covil
+Apolo|art4|Perseguiu Dafne
+Apolo|his3|Programa que levou o homem à Lua
+árabe|hum3|Idioma do Alcorão
+árido|geo3|Clima do deserto
+armas|art4|"As (?) e os barões assinalados"
+aroma|sig4|Buquê
+arroz|nat4|Cereal do risoto
+ártico|geo3|Oceano do polo Norte
+Assis|geo4|Cidade de São Francisco
+Atena|art4|Nasceu da cabeça de Zeus
+Atenas|his4|Cidade de Péricles
+Átila|his4|Huno derrotado nos Campos Cataláunicos
+Atlas|art4|Titã que sustenta o céu
+atlas|geo3|Livro de mapas
+átomo|nat4|"Indivisível", para Demócrito
+atroz|sig4|Cruel, desumano
+audaz|sig4|Ousado
+Áustria|geo4|País natal de Mozart
+avaro|sig4|Harpagão, em Molière
+aveia|nat3|Cereal do mingau
+axila|nat4|Sovaco
+axioma|nat5|Verdade que dispensa prova
+Bagdá|geo4|Capital dos califas abássidas
+banal|sig4|Trivial
+barão|his3|Título de Mauá
+Belém|hum3|Cidade natal de Jesus
+Berna|geo4|Capital da Suíça
+bispo|sig3|Peça que anda na diagonal
+Bizet|mus4|Compositor de "Carmen"
+bolsa|pol3|Lugar de negociar ações
+bônus|sig3|Prêmio extra
+boreal|geo4|Aurora do norte
+Brahma|hum4|Deus criador hindu
+brasa|sig3|Carvão aceso
+breve|mus5|Figura que vale duas semibreves
+brisa|geo3|Vento leve do mar
+Bruxo|art4|O do Cosme Velho era Machado
+burgo|his4|Cidade medieval
+cabala|hum5|Mística judaica
+Cairo|geo3|Capital do Egito
+cálix|sig5|Taça
+Camus|art4|Autor de "A Peste"
+Capri|geo5|Ilha italiana da Gruta Azul
+carta|art4|A de Caminha relatou a descoberta
+casal|sig3|Par de noivos
+casta|hum4|Brâmanes formam uma
+César|his4|Cruzou o Rubicão
+cetro|his4|Bastão do rei
+Chopin|mus4|Compositor polonês de noturnos
+cisne|mus4|"O Lago dos (?)s"
+civil|his4|Guerra entre cidadãos do mesmo país
+clone|nat3|Dolly, em relação à ovelha original
+cloro|nat3|Elemento usado em piscinas
+Colombo|his3|Chegou à América em 1492
+corpo|hum4|Oposto da alma, para Descartes
+corvo|art4|"Nunca mais", diz a ave de Poe
+cosmo|nat4|Universo ordenado
+crase|hum3|Fusão de dois "as"
+credo|hum4|Oração que resume a fé
+Cronos|art4|Titã que devorava os filhos
+Cuzco|geo4|Antiga capital inca
+Dante|art4|Guiado por Virgílio no Inferno
+Darwin|nat4|Viajante do Beagle
+Debret|art4|Retratou o Brasil de Dom João VI
+Degas|art4|Pintor das bailarinas
+dever|hum4|Agir por ele é moral, para Kant
+Diana|his4|Deusa romana da caça
+dogma|hum4|Verdade de fé indiscutível
+Dolly|nat3|Ovelha clonada
+domar|sig3|Amansar
+Duque|his3|(?) de Caxias, patrono do Exército
+ébano|nat4|Madeira negra
+ébrio|sig4|Embriagado
+elite|hum4|Para Pareto, minoria que governa
+enigma|art4|O da Esfinge
+época|sig3|Período
+épico|art4|Gênero de "Os Lusíadas"
+etéreo|sig4|Sutil, celestial
+ética|hum4|Aristóteles a dedicou a Nicômaco
+exato|sig4|Rigoroso
+exílio|art3|"Canção do (?)", de Gonçalves Dias
+fábula|art4|Gênero de La Fontaine
+farol|geo4|O de Alexandria era uma maravilha
+fauna|nat3|Conjunto de animais
+fauno|art4|Criatura metade homem, metade bode
+Fausto|art4|Vendeu a alma a Mefistófeles
+fêmur|nat3|Maior osso do corpo
+Fênix|art3|Ave que renasce das cinzas
+feudo|his4|Concedido ao vassalo
+fluido|nat4|Líquido ou gás
+fobia|hum3|Medo irracional
+fóton|nat4|Partícula de luz
+Freud|hum4|Autor de "Totem e Tabu"
+Frevo|mus4|Ritmo de "Vassourinhas"
+fusão|nat4|Reação que ocorre no Sol
+Galeão|his4|Navio espanhol do ouro
+galho|nat3|Ramificação da árvore
+ganso|nat3|Dele se faz foie gras
+gauche|art4|"Vai, Carlos! ser (?) na vida"
+genro|sig3|Marido da filha
+globo|geo3|Representação esférica da Terra
+Godot|art5|Esperado em vão na peça de Beckett
+gótico|art4|Estilo de Notre-Dame
+Greta|pop4|(?) Garbo, atriz sueca
+grego|hum3|Idioma de Platão
+gueto|his4|Bairro judeu cercado
+Haiti|geo4|Primeira república negra das Américas
+Haydn|mus5|Compositor chamado de pai da sinfonia
+Hegel|hum4|Filósofo da "Fenomenologia do Espírito"
+herói|art4|Macunaíma, "sem nenhum caráter"
+Hórus|his4|Deus egípcio com cabeça de falcão
+húmus|nat4|Matéria orgânica do solo
+Ícaro|art3|Filho de Dédalo
+idílio|art5|Amor poético e pastoril
+ídolo|pop3|É venerado pelos fãs
+Ilíada|art4|Poema da cólera de Aquiles
+incas|his4|Seu império era o Tahuantinsuyo
+Ibsen|art5|Dramaturgo norueguês
+inato|hum4|Que nasce com o indivíduo
+índigo|art4|Azul da calça jeans
+inércia|nat4|Primeira lei de Newton
+Irene|art4|"(?) no Céu", poema de Bandeira
+ironia|art4|Figura que diz o contrário
+isento|sig4|Imparcial
+Jasão|art4|Líder dos argonautas
+Joyce|art5|Autor de "Ulisses"
+Juno|art4|Hera, para os romanos
+Kafka|art4|Criador de Gregor Samsa
+lagoa|geo3|A Rodrigo de Freitas, no Rio
+lápide|sig4|Pedra do túmulo
+largo|mus5|Andamento muito lento
+laser|nat4|Feixe de luz concentrada
+látex|nat4|Matéria-prima da borracha
+lauto|sig5|Farto, abundante
+legal|pol3|Conforme a lei
+Lisboa|geo4|Cidade destruída em 1755 por terremoto
+lírio|nat4|Flor da pureza
+livro|art4|O de Gutenberg foi a Bíblia
+Locke|hum4|Filósofo inglês da "tábula rasa"
+lótus|hum4|Flor sagrada do budismo
+Lucas|hum3|Evangelista médico
+Lutero|his3|Autor das 95 teses
+luzes|his4|Século do Iluminismo
+macro|sig4|Prefixo de "economia"
+magma|geo4|Rocha derretida no interior da Terra
+Magna|his4|Carta de João Sem Terra
+Maias|art4|"Os (?)", romance de Eça
+Manet|art4|Autor de "Almoço na Relva"
+Marco|his4|(?) Polo, viajante veneziano
+Maria|hum3|Mãe de Jesus
+matiz|art4|Gradação de cor
+Medeia|art4|Matou os filhos por vingança
+Médici|his4|Família poderosa de Florença
+mel|art5|Base do hidromel
+Minas|his4|Terra dos inconfidentes
+mirra|hum4|Presente dos magos, com ouro e incenso
+mitose|nat4|Divisão que gera células iguais
+moeda|pol3|O real ou o iene
+moral|art3|Lição da fábula
+Moisés|hum3|Abriu o mar Vermelho
+monge|hum3|Religioso do mosteiro
+Munch|art4|Pintor de "O Grito"
+nação|hum4|"Comunidade imaginada", para Anderson
+naval|his4|Relativo à Marinha
+nazista|his3|Seguidor de Hitler
+néctar|art4|Bebida dos deuses gregos
+Nepal|geo4|País de Katmandu
+nervo|nat4|O ciático é um
+Niágara|geo4|Cataratas entre EUA e Canadá
+ninfa|art4|Divindade dos bosques gregos
+nobre|his4|Dom Quixote, por condição
+noção|sig3|Ideia vaga
+nuvem|nat4|Cirro ou cúmulo
+oásis|geo4|Parada das caravanas
+óbito|nat3|Falecimento
+óbolo|his5|Moeda grega dada a Caronte
+óbice|sig5|Obstáculo
+ócio|hum4|Descanso "criativo", para De Masi
+ômega|nat4|Última letra grega
+oliva|nat4|Azeitona
+ópera|mus4|"Aida" ou "O Guarani"
+ópio|his4|Motivo de guerra entre China e Inglaterra
+ópio|hum4|"(?) do povo", para Marx
+ótica|nat4|Estudo da luz
+ouvir|sig3|Escutar
+óvulo|nat3|Gameta feminino
+ovário|nat4|Glândula do estrogênio
+Oslo|geo4|Cidade do Nobel da Paz
+pacto|pol3|Acordo solene
+pagão|hum4|Não batizado
+papal|hum4|Relativo ao Vaticano
+Páris|art4|Raptou Helena
+Pasteur|nat4|Criou a vacina antirrábica
+pátio|sig3|Área do recreio
+peão|sig3|Peça menor do xadrez
+pedal|mus3|Acessório do pianista
+perna|nat4|Tem tíbia e fíbula
+Pessoa|art3|Criador de Alberto Caeiro
+piano|mus4|"Suave", em italiano, na partitura
+pilar|sig3|Coluna
+Pilar|art5|(?) del Río, viúva de Saramago
+pinho|nat4|Madeira de móveis claros
+Platão|hum4|Fundador da Academia
+poeta|art4|"O (?) é um fingidor"
+prata|geo4|Metal de Potosí
+praxe|sig4|Costume
+prosa|art4|Monsieur Jourdain a fazia sem saber
+próton|nat3|Partícula positiva
+prumo|sig4|Instrumento do pedreiro
+pulso|nat3|Local do relógio
+queda|his3|A da Bastilha foi em 1789
+Quéops|his4|Dono da maior pirâmide
+Rembrandt|art4|Pintor de "A Ronda Noturna"
+radar|nat3|Detecta aviões
+ramal|sig4|Linha secundária
+Raul|mus3|O Maluco Beleza
+razão|hum4|A "pura" foi criticada por Kant
+régia|nat3|Vitória-(?), planta aquática
+relva|nat3|Grama
+renda|sig3|Trabalho da rendeira
+retina|nat4|Tem cones e bastonetes
+Rodin|art4|Autor de "O Beijo", em mármore
+Rosa|art4|Criador de Riobaldo e Diadorim
+rural|geo3|Relativo ao campo
+Safira|nat3|Pedra preciosa azul
+salmo|hum3|Cântico de Davi
+Salomé|hum4|Pediu a cabeça de João Batista
+samba|mus4|Gênero de "Pelo Telefone", de 1917
+Sansão|hum3|A força dele estava no cabelo
+sátira|art4|Gênero de Juvenal
+Sertão|art3|"Grande (?): Veredas"
+senha|sig3|Protege a conta
+sépala|nat5|Peça do cálice da flor
+sereia|art3|Tentou Ulisses com o canto
+sigla|hum3|ONU, por exemplo
+signo|hum4|Significante mais significado
+sinal|sig3|Semáforo
+Sinai|hum4|Monte dos Dez Mandamentos
+sisal|nat4|Fibra das cordas
+Sísifo|art4|Rolava a pedra montanha acima
+sócio|sig3|Parceiro da empresa
+sofia|hum4|"Sabedoria", em grego
+sogra|sig3|Mãe do cônjuge
+Stálin|his4|Sucessor de Lenin
+sumir|sig3|Desaparecer
+tabu|hum4|Proibição sagrada, na Polinésia
+Tânger|geo5|Porto marroquino junto a Gibraltar
+tarô|hum4|Cartas do adivinho
+teatro|art4|Arte de Ésquilo
+tecla|mus3|Peça do piano
+tênis|sig3|Esporte de Guga
+terno|sig3|Traje de paletó e calça
+terra|his4|João Sem (?), rei inglês
+Texas|geo3|Estado da estrela solitária, nos EUA
+tíbia|nat4|Osso da canela
+Tibre|geo4|Rio de Roma
+Tigre|geo4|Rio da Mesopotâmia
+Tirana|geo5|Capital da Albânia
+tirano|pol4|Governante cruel
+Titã|art4|Prometeu, por origem
+Titã|nat4|Maior lua de Saturno
+torso|art4|Tronco, na escultura
+trema|hum4|Sinal abolido em "linguiça"
+trova|art4|Quadra popular rimada
+túmulo|sig3|Jazigo
+turbo|sig4|Motor com mais potência
+úmido|nat3|Molhado de leve
+único|sig3|Sem igual
+útero|nat3|Órgão da gestação
+vácuo|nat3|Espaço sem matéria
+vapor|his4|Movia a máquina de Watt
+vasto|sig4|Amplo
+Verdi|mus4|Compositor de "Aida"
+Verne|art4|Autor de "Viagem ao Centro da Terra"
+verso|art4|O alexandrino tem doze sílabas
+vetor|nat4|Tem módulo, direção e sentido
+vidro|nat3|Areia derretida
+vigor|sig3|Força
+vinil|mus3|Material do LP
+vinho|hum4|Milagre de Caná
+vírus|nat4|Parasita sem células
+viúva|sig3|Perdeu o marido
+Vishnu|hum4|Deus preservador hindu
+voraz|sig4|Que devora
+Xangô|hum4|Orixá da justiça e dos raios
+Yalta|his5|Conferência de Churchill, Roosevelt e Stálin
+zebra|sig3|Resultado inesperado
+zinco|mus4|"Barracão de (?)", samba
+# ---- reforço do nível muito difícil
+abio|nat5|Fruto amarelo da Amazônia
+acme|sig5|Ponto culminante
+adro|hum5|Pátio em frente à igreja
+aedo|art5|Poeta cantor da Grécia arcaica
+afta|nat3|Pequena ferida na boca
+agro|sig5|Azedo, ácido
+Ájax|art5|Herói que disputou as armas de Aquiles
+alfa|nat3|Primeira letra grega
+alho|nat3|Afasta vampiros
+álibi|pol4|Prova de ausência do local do crime
+ápice|sig4|Cume
+Argos|art5|Gigante de cem olhos
+aríete|his5|Máquina de derrubar portões
+arpão|sig4|Arma da pesca da baleia
+arroio|geo5|Pequeno riacho
+asno|art4|Montaria de Sancho Pança
+átimo|sig5|Instante
+átono|hum5|Sem acento tônico
+aresta|nat4|O cubo tem doze
+azo|sig5|Ensejo, ocasião
+bardo|art5|Poeta celta
+bazar|sig3|Mercado oriental
+brio|sig4|Amor-próprio, dignidade
+cabal|sig5|Completo, pleno
+Calvino|hum4|Reformador de Genebra
+cariz|sig5|Aparência, feição
+cerne|sig4|Parte central
+Cítara|mus5|Instrumento de Ravi Shankar
+clava|his5|Arma de Hércules
+coeso|sig4|Bem unido
+corso|his5|Pirata autorizado pelo rei fazia guerra de (?)
+crível|sig4|Digno de crédito
+Dédalo|art4|Construtor do labirinto de Creta
+desvelo|sig5|Cuidado extremo
+díspar|sig5|Desigual
+douto|sig5|Erudito
+dríade|art5|Ninfa das árvores
+Electra|art5|Irmã de Orestes
+elegia|art5|Poema de lamento
+Eneias|art5|Herói de Virgílio
+Eneida|art4|Epopeia de Virgílio
+esteta|art5|Cultor do belo
+estio|sig5|Verão, em linguagem literária
+Éolo|art5|Senhor dos ventos
+éon|nat5|Maior divisão do tempo geológico
+ária|his5|Raça inventada pelo nazismo (fem.)
+ermo|sig5|Desabitado
+estro|art5|Inspiração poética
+Eufrates|geo4|Rio da antiga Babilônia
+exangue|sig5|Sem sangue, esgotado
+fátuo|sig5|Diz-se do fogo dos pântanos
+fausto|sig5|Pompa, luxo
+fescenino|art5|Obsceno, em literatura
+fímbria|sig5|Franja, orla
+flébil|sig5|Choroso, fraco
+frugal|sig4|Simples na alimentação
+gnomo|art3|Anão guardião de tesouros
+gnose|hum5|Conhecimento espiritual
+glosa|art5|Desenvolve o mote
+haicai|art4|Poema japonês de três versos
+haste|sig3|Mastro da bandeira
+hilota|his5|Servo do Estado em Esparta
+ibidem|hum5|"No mesmo lugar", nas citações
+ignaro|sig5|Ignorante
+ígneo|geo5|Relativo ao fogo
+ilação|sig5|Dedução
+incauto|sig5|Imprudente
+inerte|sig4|Sem movimento
+iníquo|sig5|Injusto
+ínterim|sig5|Intervalo de tempo
+jaez|sig5|Laia, tipo
+Jano|his5|Deus romano de duas faces
+Juba|geo5|Capital do Sudão do Sul
+Laos|geo4|País de Vientiane
+lascivo|sig5|Sensual
+látego|sig5|Chicote
+lavra|sig5|Cultivo; autoria
+Lomé|geo5|Capital do Togo
+Malé|geo5|Capital das Maldivas
+Lima|geo4|Cidade de Pizarro no Pacífico
+Dili|geo5|Capital do Timor-Leste
+Doha|geo5|Capital do Catar
+Riga|geo5|Capital da Letônia
+Baku|geo5|Capital do Azerbaijão
+Acra|geo5|Capital de Gana
+Apia|geo5|Capital de Samoa
+Suva|geo5|Capital de Fiji
+Praia|geo5|Capital de Cabo Verde
+Saná|geo5|Capital do Iêmen
+Mênfis|his5|Capital do Egito antigo
+Minos|art5|Rei de Creta
+mesto|sig5|Triste
+Mileto|his5|Cidade natal de Tales
+mísula|art5|Suporte saliente na parede
+moroso|sig4|Lento
+múnus|pol5|Encargo público
+nédio|sig5|Gordo e lustroso
+néscio|sig5|Tolo
+Nínive|his5|Capital da Assíria
+Noruega|geo4|País dos fiordes
+oca|art5|Edifício de Niemeyer no Ibirapuera
+óctuplo|nat5|Oito vezes maior
+odre|sig5|Saco de couro para vinho
+olente|sig5|Perfumado
+Orestes|art5|Vingou a morte de Agamenon
+Oscar|art4|Primeiro nome de Niemeyer
+ósculo|sig5|Beijo
+ourives|art4|Artesão do ouro
+páreo|sig4|Corrida de cavalos
+pérfido|sig4|Traiçoeiro
+Pilatos|hum4|Lavou as mãos
+prístino|sig5|Primitivo, antigo
+pudico|sig5|Recatado
+quiçá|sig4|Talvez
+réquiem|mus4|Missa dos mortos, como a de Mozart
+rútilo|sig5|Brilhante
+sandeu|sig5|Idiota
+sáfaro|sig5|Estéril, bravio
+Siena|geo5|Cidade toscana do Palio
+silvo|sig4|Assobio da cobra
+sóror|hum5|Freira
+Sólon|his5|Legislador de Atenas
+sumério|his4|Criador da escrita cuneiforme
+suserano|his4|Senhor do vassalo
+tácito|sig5|Subentendido
+talante|sig5|Vontade, arbítrio
+tarso|nat5|Conjunto de ossos do pé
+tênue|sig4|Fino, sutil
+torpe|sig4|Infame
+Trento|his5|Concílio da Contrarreforma
+tropel|sig5|Tumulto de cavalos
+ulna|nat4|Vizinha do rádio
+umbral|sig4|Soleira da porta
+untar|sig3|Passar manteiga na forma
+vário|sig5|Diverso
+vates|art5|Poetas
+vesano|sig5|Louco
+vítreo|sig4|Transparente como vidro
+Vitória|geo4|Lago onde nasce o Nilo Branco
+xisto|geo5|Rocha que se divide em lâminas
+zéfiro|art5|Vento suave do oeste
+# ---- outros idiomas para os níveis altos
+owl|en4|Ave de Minerva, em inglês|É a coruja. Três letras.
+elm|en5|Olmo, em inglês|Freddy Krueger assombra a rua (?) Street.
+ivy|en5|Hera, em inglês|(?) League, grupo de universidades americanas.
+ink|en4|Tinta de caneta, em inglês|Rima com "pink".
+oak|en5|Carvalho, em inglês|Três letras, começa com O.
+dew|en5|Orvalho, em inglês|Parece "new" com D.
+ajedrez|es5|Xadrez, em espanhol|Sete letras, começa com A.
+ayuno|es5|Jejum, em espanhol|Vem antes do "desayuno".
+nido|es4|Ninho, em espanhol|Já deu nome a leite em pó.
+oveja|es4|Ovelha, em espanhol|Troque o LH por uma letra.
+reloj|es4|Relógio, em espanhol|Termina em J.
+rodilla|es5|Joelho, em espanhol|Lembra "rótula".
+aile|fr5|Asa, em francês|Lê-se quase como "él".
+âne|fr5|Burro, em francês|"Asno", sem o S e o O.
+épée|fr5|Espada, em francês|É uma das armas da esgrima.
+hiver|fr5|Inverno, em francês|Lembra "hibernar".
+loup|fr5|Lobo, em francês|O (?)-garou é o lobisomem.
+oeil|fr5|Olho, em francês|Está em trompe-l'(?).
+oie|fr5|Ganso, em francês|Três vogais.
+reine|fr4|Rainha, em francês|Lembra "reinar".
+ara|tu5|Dia, em tupi|Três letras. Está dentro de "arara".
+sy|tu5|Mãe, em tupi|Duas letras, com Y.
+pindoba|tu4|Palmeira, em tupi|Lembra Pindorama.
+katu|tu5|Bom, em tupi antigo, com K|Está em Botucatu.
+ementa|lu4|Cardápio, em Portugal|No Brasil, é o resumo de um curso.
+betão|lu5|Concreto, em Portugal|Vem do francês "béton".
+cacifo|lu5|Armário com chave, em Portugal|Seis letras, começa com CA.
+penso|lu4|Band-aid, em Portugal|É também o verbo de Descartes.
+portagem|lu4|Pedágio, em Portugal|Lembra "porta".
+propina|lu5|Mensalidade da faculdade, em Portugal|No Brasil, é suborno.
+chávena|lu4|Xícara, em Portugal|Sete letras, começa com CH.
+elétrico|lu4|Bonde, em Portugal|É movido a eletricidade.
