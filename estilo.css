@@ -20,7 +20,7 @@ button { font: inherit; color: inherit; touch-action: manipulation; }
 a { color: var(--verde); }
 :focus-visible { outline: 3px solid var(--verde); outline-offset: 2px; }
 
-.topo { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 6px 8px; padding: 8px max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left)); }
+.topo { display: grid; grid-template-columns: 1fr auto auto; align-items: center; gap: 6px 8px; padding: 8px max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left)); }
 .marca { font-weight: 700; font-size: 26px; line-height: 1; color: var(--tinta); text-decoration: none; }
 #abas { grid-column: 1 / -1; display: flex; gap: 4px; }
 #abas a { flex: 1 1 0; min-width: 0; height: 40px; display: grid; place-items: center; position: relative; background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; color: var(--tinta); text-decoration: none; font-weight: 700; overflow: hidden; }
@@ -29,6 +29,8 @@ a { color: var(--verde); }
 #abas a[aria-current]::after { background: var(--foco); }
 
 .botao { min-height: 40px; padding: 4px 14px; background: var(--papel); border: 1px solid var(--linha); border-radius: 4px; font-weight: 700; cursor: pointer; }
+select { font: inherit; }
+select.botao { padding: 4px 8px; color: var(--tinta); }
 .botao[aria-pressed="true"] { background: var(--marca); }
 .botao:disabled { opacity: .45; cursor: default; }
 

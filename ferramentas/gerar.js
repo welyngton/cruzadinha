@@ -1,12 +1,22 @@
-// Gera as 10 grades de cruzadas diretas a partir de banco.txt e grava ../dados.js
+// Gera as 50 grades (5 níveis com 10 cruzadinhas) a partir dos bancos e grava ../dados.js
 // Uso: node gerar.js [caminho/Palavras_PT-BR.txt]
 // O argumento opcional confere as palavras portuguesas na lista de Alfredo Filho.
 'use strict';
 const fs = require('fs'), path = require('path');
-const COL = 8, LIN = 12, N = COL * LIN, CASA = 27; // CASA = casa de definição
-const LARGURA = 900, TENTATIVAS = +process.env.TENTATIVAS || 4;
+const { Worker, isMainThread, parentPort } = require('worker_threads');
+const CASA = 27, LARGURA = 900; // CASA = casa de definição
+const PARALELAS = 4, RODADAS = +process.env.RODADAS || 1;
+const MAX_IDIOMAS = 5; // termos em outros idiomas por cruzadinha
 const IDIOMAS = ['en', 'es', 'tu', 'lu', 'fr'];
 
+// aceita: níveis de definição permitidos (o primeiro é o preferido); tema: peso das palavras do tema
+const NIVEIS = [
+  { nome: 'Muito fácil', colunas: 7, linhas: 9, aceita: [1, 2], tema: 7.5 },
+  { nome: 'Fácil', colunas: 8, linhas: 10, aceita: [2, 1, 3], tema: 6.5 },
+  { nome: 'Médio', colunas: 8, linhas: 12, aceita: [3, 2, 4], tema: 4.8 },
+  { nome: 'Difícil', colunas: 8, linhas: 13, aceita: [4, 3, 5], tema: 4.8 },
+  { nome: 'Muito difícil', colunas: 8, linhas: 14, aceita: [5, 4, 3], tema: 4.8 },
+];
 const PAGINAS = [
   ['Significado das palavras', ['sig']],
   ['História', ['his']],
@@ -17,30 +27,36 @@ const PAGINAS = [
   ['Geografia', ['geo']],
   ['Ciências da natureza', ['nat']],
   ['Ciências humanas', ['hum', 'his']],
-  ['Volta ao mundo em palavras', IDIOMAS],
+  ['Variedades', []],
 ];
 
+let COL = 0, LIN = 0, N = 0;
 let semente = +process.env.SEMENTE || 7;
 const rnd = () => { semente = (semente + 0x6D2B79F5) | 0; let t = Math.imul(semente ^ semente >>> 15, 1 | semente); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
 const normal = s => s.normalize('NFD').toUpperCase().replace(/[^A-Z]/g, '');
 
 // ---------- banco ----------
 const mapa = new Map();
-for (const linha of fs.readFileSync(path.join(__dirname, 'banco.txt'), 'utf8').split('\n')) {
-  if (!linha || linha[0] === '#') continue;
-  const [palavra, tema, texto, dica, artigo] = linha.split('|');
-  const n = normal(palavra);
-  if (n.length > 1 && n.length <= 11) {
-    if (!mapa.has(n)) mapa.set(n, []);
-    mapa.get(n).push({ palavra, tema, texto, dica: dica || '', artigo, usos: 0 });
+for (const arquivo of ['banco.txt', 'banco-dificil.txt']) {
+  for (const linha of fs.readFileSync(path.join(__dirname, arquivo), 'utf8').split('\n')) {
+    if (!linha || linha[0] === '#') continue;
+    const [palavra, marca, texto, dica, artigo] = linha.split('|');
+    const [, tema, num] = marca.match(/^([a-z]+)(\d?)$/);
+    // sem número: idiomas valem 2 (inglês e espanhol) ou 3; o resto depende de precisar de dica
+    const nivel = +num || (IDIOMAS.includes(tema) ? (tema === 'en' || tema === 'es' ? 2 : 3) : dica ? 3 : tema === 'sig' ? 1 : 2);
+    const n = normal(palavra);
+    if (n.length > 1 && n.length <= 11) {
+      if (!mapa.has(n)) mapa.set(n, []);
+      mapa.get(n).push({ palavra, tema, nivel, texto, dica: dica || '', artigo, usos: 0, usosNivel: 0, idioma: IDIOMAS.includes(tema) });
+    }
   }
 }
-if (process.argv[2]) {
+if (isMainThread && process.argv[2]) {
   const lista = new Set(fs.readFileSync(process.argv[2], 'utf8').split(/\r?\n/));
   const fora = [...mapa.values()].flat().filter(e => e.palavra.length > 2 && e.palavra === e.palavra.toLowerCase() && !['en', 'es', 'fr'].includes(e.tema) && !lista.has(e.palavra));
   console.log('Fora da lista Palavras_PT-BR:', fora.map(e => e.palavra).join(', ') || 'nenhuma');
 }
-const PAL = [...mapa.keys()];
+const PAL = [...mapa.keys()], usoPalavra = new Map();
 const filhos = [new Int32Array(27)], fim = [-1], falta = [99];
 PAL.forEach((p, id) => {
   let no = 0; falta[0] = Math.min(falta[0], p.length);
@@ -52,9 +68,25 @@ PAL.forEach((p, id) => {
   fim[no] = id;
 });
 
-const limite = n => n.length === 2 ? 3 : 1; // vezes que a mesma definição pode voltar
-const livre = p => mapa.get(p).some(e => e.usos < limite(p));
-const jaUsada = p => mapa.get(p).reduce((s, e) => s + e.usos, 0);
+// definições que ainda podem entrar neste nível, da melhor para a pior
+function opcoes(p, nivel, temas) {
+  const curta = p.length === 2;
+  const peso = e => nivel.aceita.indexOf(e.nivel) + e.usos * 2 + e.usosNivel * 4 + (e.idioma ? 6 : 0) - (temas.includes(e.tema) ? 5 : 0);
+  return mapa.get(p)
+    .filter(e => nivel.aceita.includes(e.nivel) && e.usosNivel < (curta ? 2 : 1) && e.usos < (curta ? 4 : 2))
+    .sort((a, b) => peso(a) - peso(b));
+}
+// valor de cada palavra para a página (null = indisponível)
+function avaliar(nivel, temas) {
+  return PAL.map(p => {
+    const e = opcoes(p, nivel, temas)[0];
+    if (!e) return null;
+    let v = [0, 0, -3.2, -0.6, 1.2, 2.2, 3, 3.6, 4, 4, 4, 4][p.length];
+    if (temas.includes(e.tema)) v += p.length > 2 ? nivel.tema : 1.5;
+    v += [0.9, 0, -0.9][nivel.aceita.indexOf(e.nivel)] - e.usos * 1.5 - (e.idioma ? 0.4 : 0);
+    return v - (usoPalavra.get(p) || 0) * 0.8;
+  });
+}
 
 function padraoBorda(tam) { // índices com casa de definição, separados por 1 ou 2 letras
   for (;;) {
@@ -64,16 +96,9 @@ function padraoBorda(tam) { // índices com casa de definição, separados por 1
   }
 }
 
-function tentar(temas) {
+function tentar(base, estrangeira) {
   const topo = padraoBorda(COL), lateral = padraoBorda(LIN);
-  const valor = PAL.map(p => {
-    if (!livre(p)) return null;
-    const es = mapa.get(p).filter(e => e.usos < limite(p));
-    let v = [0, 0, -3.2, -0.6, 1.2, 2.2, 3, 3.6, 4, 4, 4, 4][p.length];
-    if (es.some(e => temas.includes(e.tema))) v += p.length > 2 ? (temas === IDIOMAS ? 6 : 4.2) : 1.5;
-    else if (es.some(e => IDIOMAS.includes(e.tema))) v += 0.9;
-    return v - jaUsada(p) * 1.2 + rnd() * 1.5;
-  });
+  const valor = base.map(v => v === null ? null : v + rnd() * 1.5);
   // potencial de cada prefixo: quantas palavras ainda cabem a partir dele
   const cont = new Float64Array(filhos.length);
   for (let no = filhos.length - 1; no >= 0; no--) {
@@ -99,6 +124,7 @@ function tentar(temas) {
         }
         const id = fim[no];
         if (id < 0 || valor[id] === null || usadas.includes(id)) return null;
+        if (estrangeira[id] && usadas.filter(x => estrangeira[x]).length >= MAX_IDIOMAS) return null;
         usadas.push(id); return valor[id];
       };
       // casa de definição
@@ -208,30 +234,46 @@ function extrair(g, ate) {
   return ps;
 }
 
-const saida = [];
-// as páginas de vocabulário mais específico escolhem primeiro
-for (const i of [9, 4, 3, 2, 5, 1, 7, 6, 0, 8]) {
-  const [titulo, temas] = PAGINAS[i];
-  let melhor = null;
-  for (let t = 0; t < TENTATIVAS || !melhor; t++) {
-    if (t > 60) throw new Error('sem solução: ' + titulo);
-    const x = tentar(temas);
-    if (x && (x.s -= x.palavras.vazias * 5, !melhor || x.s > melhor.s)) melhor = x;
-  }
-  let doTema = 0, ling = 0;
-  const palavras = melhor.palavras.sort((a, b) => a.k - b.k || (a.d < b.d ? -1 : 1)).map(p => {
-    const peso = e => e.usos * 10 - (temas.includes(e.tema) ? 5 : 0) - (IDIOMAS.includes(e.tema) ? 1 : 0);
-    const e = mapa.get(p.w).filter(e => e.usos < limite(p.w)).sort((a, b) => peso(a) - peso(b))[0];
-    e.usos++;
-    if (temas.includes(e.tema)) doTema++;
-    if (IDIOMAS.includes(e.tema)) ling++;
-    return { r: p.r, c: p.c, d: p.d, k: p.k, w: p.w, p: e.palavra, t: e.tema, q: e.texto, ...(e.dica && { h: e.dica }), ...(e.artigo && { f: e.artigo }) };
+// ---------- execução ----------
+if (!isMainThread) {
+  parentPort.on('message', m => {
+    ({ COL, LIN } = m); N = COL * LIN; semente = m.semente;
+    let melhor = null;
+    for (let t = 0; t < 40 && (t < RODADAS || !melhor); t++) {
+      const x = tentar(m.base, m.estrangeira);
+      if (x && (x.s -= x.palavras.vazias * 5, !melhor || x.s > melhor.s)) melhor = x;
+    }
+    parentPort.postMessage(melhor && { s: melhor.s, vazias: melhor.palavras.vazias, palavras: [...melhor.palavras] });
   });
-  saida[i] = { titulo, palavras };
-  const casas = N - new Set(palavras.flatMap(p => [...p.w].map((_, j) => p.d === 'h' ? p.r * COL + p.c + j : (p.r + j) * COL + p.c))).size;
-  console.log(`${i + 1}. ${titulo}: ${palavras.length} palavras, ${doTema} do tema, ${ling} estrangeiras, ${casas} casas de definição, vazias ${melhor.palavras.vazias}, média ${(palavras.reduce((s, p) => s + p.w.length, 0) / palavras.length).toFixed(1)}`);
-  console.log('   ' + palavras.map(p => p.p).join(' '));
-}
-fs.writeFileSync(process.env.SAIDA || path.join(__dirname, '..', 'dados.js'),
-  '// Gerado por ferramentas/gerar.js. Não edite à mão.\nconst COLUNAS = ' + COL + ', LINHAS = ' + LIN + ';\nconst PAGINAS = [\n' +
-  saida.map(p => '{"titulo":' + JSON.stringify(p.titulo) + ',"palavras":[\n' + p.palavras.map(w => JSON.stringify(w)).join(',\n') + ']}').join(',\n') + '];\n');
+} else (async () => {
+  const equipe = Array.from({ length: PARALELAS }, () => new Worker(__filename));
+  const pedir = (w, m) => new Promise((ok, erro) => { w.once('message', ok); w.once('error', erro); w.postMessage(m); });
+  const saida = NIVEIS.map(({ nome, colunas, linhas }) => ({ nome, colunas, linhas, paginas: [] }));
+  let base = semente;
+  for (let v = NIVEIS.length - 1; v >= 0; v--) {
+    const nivel = NIVEIS[v];
+    for (const es of mapa.values()) for (const e of es) e.usosNivel = 0;
+    // as páginas de vocabulário mais específico escolhem primeiro
+    for (const i of [4, 3, 2, 5, 1, 7, 6, 0, 8, 9]) {
+      const [titulo, temas] = PAGINAS[i], valores = avaliar(nivel, temas);
+      const estrangeira = PAL.map((p, j) => valores[j] !== null && opcoes(p, nivel, temas)[0].idioma);
+      const rs = await Promise.all(equipe.map(w => pedir(w, { COL: nivel.colunas, LIN: nivel.linhas, semente: base += 7919, base: valores, estrangeira })));
+      const melhor = rs.filter(Boolean).sort((a, b) => b.s - a.s)[0];
+      if (!melhor) throw new Error(`sem solução: ${nivel.nome}, ${titulo}`);
+      const usadas = [];
+      const palavras = melhor.palavras.sort((a, b) => a.k - b.k || (a.d < b.d ? -1 : 1)).map(p => {
+        const e = opcoes(p.w, nivel, temas)[0];
+        usadas.push(e); usoPalavra.set(p.w, (usoPalavra.get(p.w) || 0) + 1);
+        return { r: p.r, c: p.c, d: p.d, k: p.k, w: p.w, p: e.palavra, t: e.tema, q: e.texto, ...(e.dica && { h: e.dica }), ...(e.artigo && { f: e.artigo }) };
+      });
+      for (const e of usadas) { e.usos++; e.usosNivel++; }
+      saida[v].paginas[i] = { titulo, palavras };
+      console.log(`${nivel.nome} ${i + 1}. ${titulo}: ${palavras.length} palavras, ${usadas.filter(e => temas.includes(e.tema)).length} do tema, ${usadas.filter(e => e.idioma).length} em outros idiomas, vazias ${melhor.vazias}, níveis ${[1, 2, 3, 4, 5].map(x => usadas.filter(e => e.nivel === x).length).join('/')}`);
+    }
+  }
+  equipe.forEach(w => w.terminate());
+  fs.writeFileSync(process.env.SAIDA || path.join(__dirname, '..', 'dados.js'),
+    '// Gerado por ferramentas/gerar.js. Não edite à mão.\nconst NIVEIS = [\n' + saida.map(n =>
+      `{"nome":${JSON.stringify(n.nome)},"colunas":${n.colunas},"linhas":${n.linhas},"paginas":[\n` + n.paginas.map(p =>
+        `{"titulo":${JSON.stringify(p.titulo)},"palavras":[\n${p.palavras.map(w => JSON.stringify(w)).join(',\n')}]}`).join(',\n') + ']}').join(',\n') + '];\n');
+})();

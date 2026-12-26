@@ -1,8 +1,8 @@
 # Cruzadinha
 
-Dez páginas de palavras cruzadas diretas, de nível fácil, para jogar no navegador: https://welyngton.github.io/cruzadinha/
+Cinquenta palavras cruzadas diretas para jogar no navegador, em cinco níveis (de muito fácil a muito difícil) com dez cruzadinhas cada: https://welyngton.github.io/cruzadinha/
 
-Os temas vão de história a cultura pop, com termos em inglês, espanhol, francês, tupi e português de Portugal. As dicas ficam recolhidas em **Travou?**, abaixo da grade. A página **Ajuda e créditos** traz as fontes e, em seções fechadas, as dicas e respostas.
+Os temas vão de história a cultura pop, com no máximo cinco termos em outros idiomas por cruzadinha (inglês, espanhol, francês, tupi e português de Portugal). As dicas ficam recolhidas em **Travou?**, abaixo da grade. A página **Ajuda e créditos** traz as fontes e, em seções fechadas, as dicas e respostas.
 
 ## Arquivos
 
@@ -10,11 +10,11 @@ Os temas vão de história a cultura pop, com termos em inglês, espanhol, franc
 
 - `index.html`, `estilo.css`, `jogo.js`: o jogo
 - `dados.js`: as grades prontas, geradas pelo script abaixo
-- `ferramentas/banco.txt`: palavras, definições e dicas
+- `ferramentas/banco.txt` e `ferramentas/banco-dificil.txt`: palavras, definições, níveis e dicas
 - `ferramentas/gerar.js`: monta as grades a partir do banco
-- `ferramentas/ver.js`: confere os cruzamentos (`-v` imprime as grades)
+- `ferramentas/ver.js`: confere os cruzamentos e o limite de termos em outros idiomas (`-v` imprime as grades)
 
-Para gerar grades novas (Node 18 ou mais recente):
+Para gerar grades novas (leva alguns minutos; Node 18 ou mais recente):
 
 ```bash
 SEMENTE=8 node ferramentas/gerar.js [caminho/Palavras_PT-BR.txt]

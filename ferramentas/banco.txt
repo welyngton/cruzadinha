@@ -136,7 +136,7 @@ era|his|Longo período histórico
 era|sig|(?) uma vez...
 eco|nat|Repetição do som refletido
 Eco|art|Umberto (?), de "O Nome da Rosa"|Escritor italiano. O sobrenome é igual ao som que se repete.
-oca|tu|Casa indígena|Vem do tupi "oka".
+oca|hum|Casa indígena
 oco|sig|Vazio por dentro
 ora|sig|Reza
 oro|es|Ouro, em espanhol|Só muda uma letra em relação ao português.
@@ -405,28 +405,28 @@ cunhã|tu|Mulher, em tupi|(?)-poranga é a moça bonita do Boi de Parintins.
 caá|tu|Mato, folha, em tupi|Está em caatinga, "mata branca".
 tinga|tu|Branco, em tupi|Está em caatinga.
 pirá|tu|Peixe, em tupi|Está em piranha e piracema.
-taba|tu|Aldeia indígena|Vem do tupi; é um conjunto de ocas.
+taba|hum|Aldeia indígena|É um conjunto de ocas.
 curumim|tu|Menino, palavra de origem tupi|Também se diz "curumi".|Língua_tupi
 igara|tu|Canoa, em tupi|Está em igarapé, "caminho de canoa".
 piranga|tu|Vermelho, em tupi|Está em Ipiranga, "rio vermelho".
 catu|tu|Bom, em tupi|Está em Botucatu.
 poranga|tu|Bonita, em tupi|Cunhã-(?), título na festa de Parintins.
 paraná|tu|Rio grande, em tupi|É também um estado do Sul.
-tupã|tu|Trovão divino dos tupis|Quatro letras, termina com til.
-ipê|tu|Árvore de flor amarela, nome tupi|Três letras; existe também roxa e branca.
-arara|tu|Ave colorida de nome tupi|Lê-se igual de trás para frente.
-tatu|tu|Animal de casco, nome tupi|O nome vem de "casco duro".|Língua_tupi
-capim|tu|Mato que o gado come, nome tupi
-caju|tu|Fruta com castanha, nome tupi
-maracá|tu|Chocalho indígena|O plural virou instrumento latino.
-pipoca|tu|Milho estourado, nome tupi
-oca|tu|Moradia da taba|Três letras, vem do tupi.
-siri|tu|Crustáceo que anda de lado, nome tupi|É também a assistente de voz da Apple.
-cutia|tu|Roedor que enterra castanhas, nome tupi|Começa com CU; parece uma capivara pequena.
+tupã|hum|Trovão divino dos tupis|Quatro letras, termina com til.
+ipê|nat|Árvore de flor amarela
+arara|nat|Ave colorida de bico curvo
+tatu|nat|Animal de carapaça que cava tocas|Língua_tupi
+capim|nat|Mato que o gado come
+caju|nat|Fruta com castanha
+maracá|mus|Chocalho indígena|O plural virou instrumento latino.
+pipoca|sig|Milho estourado
+oca|hum|Moradia da taba
+siri|nat|Crustáceo que anda de lado|É também a assistente de voz da Apple.
+cutia|nat|Roedor que enterra castanhas|Começa com CU; parece uma capivara pequena.
 jaca|sig|Fruta grande e de casca grossa
-saci|tu|Travesso de uma perna só
-Iara|tu|Mãe-d'água das lendas|Sereia dos rios, no folclore brasileiro.|Iara
-paca|tu|Roedor de nome tupi|Quatro letras; troque o T de "pata".
+saci|art|Travesso de uma perna só
+Iara|art|Mãe-d'água das lendas|Sereia dos rios, no folclore brasileiro.|Iara
+paca|nat|Roedor de pelo com pintas brancas|Quatro letras; troque o T de "pata".
 # ---- Portugal
 comboio|lu|Trem, em Portugal|No Brasil, é um grupo de veículos juntos.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa
 autocarro|lu|Ônibus, em Portugal|Auto + um veículo de quatro rodas.|Lista_de_diferenças_lexicais_entre_versões_da_língua_portuguesa

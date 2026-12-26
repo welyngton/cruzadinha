@@ -1,6 +1,5 @@
 'use strict';
 const $ = id => document.getElementById(id);
-const COLS = COLUNAS, TOTAL = COLUNAS * LINHAS;
 const IDIOMA = { en: 'inglês', es: 'espanhol', tu: 'tupi', lu: 'português de Portugal', fr: 'francês' };
 const TEMA = { sig: 'significado de palavras', his: 'história', art: 'arte e literatura', pop: 'cultura pop', mus: 'música', pol: 'política e sociedade', geo: 'geografia', nat: 'ciências da natureza', hum: 'ciências humanas' };
 const el = (tag, props, ...filhos) => { const e = Object.assign(document.createElement(tag), props); e.append(...filhos); return e; };
@@ -10,8 +9,9 @@ const guardar = (k, v) => { try { localStorage.setItem('cruzadinha:' + k, JSON.s
 const ler = (k, padrao) => { try { return JSON.parse(localStorage.getItem('cruzadinha:' + k)) ?? padrao; } catch { return padrao; } };
 
 // ---------- modelo ----------
+let nivel = 0, COLS = 0, LINHAS = 0, TOTAL = 0, paginas = [], estados = [];
 const casasDe = p => [...p.w].map((_, i) => (p.r + (p.d === 'v' ? i : 0)) * COLS + p.c + (p.d === 'h' ? i : 0));
-const paginas = PAGINAS.map(pg => {
+const modelo = lista => lista.map(pg => {
   const sol = {}, porCasa = {}, porDef = {};
   const palavras = pg.palavras.map(p => ({ ...p, casas: casasDe(p) }));
   for (const p of palavras) {
@@ -24,24 +24,32 @@ const paginas = PAGINAS.map(pg => {
   for (const k in porDef) porDef[k].sort((a, b) => ordem[a.sai] - ordem[b.sai]);
   return { titulo: pg.titulo, palavras, sol, porCasa, porDef };
 });
-const estados = paginas.map((_, i) => { const e = ler('p' + (i + 1), {}); return { letras: e.letras || {}, reveladas: e.reveladas || {} }; });
+const chave = (v, i) => `n${v + 1}p${i + 1}`;
+const estadosDe = v => NIVEIS[v].paginas.map((_, i) => { const e = ler(chave(v, i), {}); return { letras: e.letras || {}, reveladas: e.reveladas || {} }; });
 
-let n = 0, pg = paginas[0], est = estados[0], atual = null, casa = -1, casas = [], defs = new Map(), dicaAberta = false;
+let n = 0, pg = null, est = null, atual = null, casa = -1, casas = [], defs = new Map(), dicaAberta = false;
 
 const completo = i => Object.keys(paginas[i].sol).every(k => estados[i].letras[k] === paginas[i].sol[k]);
-const salvar = () => { guardar('p' + (n + 1), est); progresso(n); };
+const salvar = () => { guardar(chave(nivel, n), est); progresso(n); };
 
 // ---------- abas ----------
-const abas = paginas.map((p, i) => el('a', { href: '#' + (i + 1), textContent: i + 1, title: p.titulo }));
-$('abas').append(...abas);
-abas.push($('irajuda'));
+let abas = [];
+$('nivel').append(...NIVEIS.map((v, i) => el('option', { value: i, textContent: v.nome })));
+$('nivel').onchange = () => { location.hash = `${+$('nivel').value + 1}-1`; $('nivel').blur(); };
 function progresso(i) {
   const ks = Object.keys(paginas[i].sol), feitas = ks.filter(k => estados[i].letras[k]).length;
   const pc = Math.round(feitas / ks.length * 100);
   abas[i].style.setProperty('--feito', pc + '%');
   abas[i].setAttribute('aria-label', `Página ${i + 1}, ${paginas[i].titulo}, ${pc}% preenchida`);
 }
-paginas.forEach((_, i) => progresso(i));
+function abrirNivel(v) {
+  nivel = v; COLS = NIVEIS[v].colunas; LINHAS = NIVEIS[v].linhas; TOTAL = COLS * LINHAS;
+  paginas = modelo(NIVEIS[v].paginas); estados = estadosDe(v);
+  abas = paginas.map((p, i) => el('a', { href: `#${v + 1}-${i + 1}`, textContent: i + 1, title: p.titulo }));
+  $('abas').replaceChildren(...abas);
+  $('nivel').value = v;
+  paginas.forEach((_, i) => progresso(i));
+}
 
 // ---------- setas ----------
 const DESENHO = { // caixa de 10 x 10; a ponta indica para onde a palavra segue
@@ -174,10 +182,10 @@ function andar(passo, soVazias) {
   }
   $('aviso').textContent = 'A grade está cheia, mas há letras erradas. Use Verificar.';
 }
-function festejar() { $('aviso').textContent = n < paginas.length - 1 ? 'Página completa. Parabéns! A próxima já espera por você.' : 'Página completa. Parabéns, você chegou ao fim!'; }
+function festejar() { $('aviso').textContent = 'Página completa. Parabéns! ' + (n < paginas.length - 1 ? 'A próxima já espera por você.' : nivel < NIVEIS.length - 1 ? 'Que tal subir de nível?' : 'Você chegou ao fim do nível mais difícil.'); }
 
 document.addEventListener('keydown', e => {
-  if ($('jogo').hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  if ($('jogo').hidden || e.target.closest?.('select') || e.ctrlKey || e.metaKey || e.altKey) return;
   const foco = document.activeElement, naGrade = foco === document.body || $('grade').contains(foco);
   if (/^\p{L}$/u.test(e.key)) {
     const l = e.key.normalize('NFD')[0].toUpperCase();
@@ -245,7 +253,7 @@ $('limpar').onclick = () => {
 };
 
 // ---------- tema ----------
-function tema(t) { document.documentElement.dataset.tema = t; $('tema').textContent = t === 'escuro' ? 'Modo claro' : 'Modo escuro'; }
+function tema(t) { document.documentElement.dataset.tema = t; $('tema').textContent = t === 'escuro' ? 'Claro' : 'Escuro'; }
 tema(ler('tema', matchMedia('(prefers-color-scheme: dark)').matches ? 'escuro' : 'claro'));
 $('tema').onclick = () => { const t = document.documentElement.dataset.tema === 'escuro' ? 'claro' : 'escuro'; tema(t); guardar('tema', t); };
 
@@ -262,7 +270,7 @@ function medir() {
   const embaixo = colunas === 1 || (!segmentos && matchMedia('(orientation: portrait)').matches);
   const altura = innerHeight - $('moldura').getBoundingClientRect().top - scrollY - 34 - (embaixo ? $('dock').offsetHeight : 0);
   // em tela estreita a largura manda; nas outras a grade procura caber inteira na altura
-  const minimo = 46;
+  const minimo = raiz.clientWidth >= 1000 ? 56 : 46;
   let t = colunas === 1 ? largura / COLS : Math.min(largura / COLS, Math.max(altura / LINHAS, minimo));
   t = Math.min(84, Math.floor(t));
   if (ampliada) t = Math.round(t * 1.7);
@@ -286,6 +294,25 @@ function montarAjuda() {
   const link = (href, texto) => el('a', { href, textContent: texto });
   const item = (...f) => el('li', {}, ...f);
   const secao = (titulo, ...f) => el('details', {}, el('summary', { textContent: titulo }), el('div', { className: 'corpo' }, ...f));
+  // o conteúdo de cada página só é montado quando alguém abre
+  const porNivel = conteudo => NIVEIS.map(v => secao(v.nome, ...v.paginas.map((p, i) => {
+    const d = el('details', {}, el('summary', { textContent: `${i + 1}. ${p.titulo}` }));
+    d.addEventListener('toggle', () => { if (d.children.length === 1) d.append(conteudo(p, v)); });
+    return d;
+  })));
+  const dicasDe = p => el('dl', { className: 'dicas' }, ...p.palavras.filter(w => w.h).flatMap(w => [el('dt', { textContent: `${w.q} (${w.w.length} letras)` }), el('dd', { textContent: w.h })]));
+  const gabarito = (p, v) => {
+    const letras = {};
+    for (const w of p.palavras) [...w.w].forEach((l, i) => { letras[(w.r + (w.d === 'v' ? i : 0)) * v.colunas + w.c + (w.d === 'h' ? i : 0)] = l; });
+    const mini = el('div', { className: 'mini' }); mini.style.setProperty('--colunas', v.colunas); mini.setAttribute('aria-hidden', 'true');
+    for (let k = 0; k < v.colunas * v.linhas; k++) mini.append(el('span', { className: letras[k] ? '' : 'n', textContent: letras[k] || '' }));
+    const lista = el('ul', {}, ...p.palavras.map(w => {
+      const li = item(el('strong', { textContent: w.p }), ': ' + w.q);
+      if (w.f) li.append(' ', link('https://pt.wikipedia.org/wiki/' + encodeURIComponent(w.f), 'Wikipédia'));
+      return li;
+    }));
+    return el('div', { className: 'gabarito' }, mini, lista);
+  };
   $('ajuda').append(
     el('h1', { textContent: 'Ajuda e respostas' }),
     el('h2', { textContent: 'Como jogar' }),
@@ -297,6 +324,7 @@ function montarAjuda() {
       item('Travou? Abaixo da grade há uma opção com esse nome, com a dica da palavra e a revelação de uma letra.'),
       item('Se a letra da grade estiver pequena, use Ampliar grade.'),
       item('No computador: setas para andar, espaço para trocar a direção, Enter para a próxima definição.'),
+      item('São cinco níveis, com dez cruzadinhas em cada um. O nível é escolhido no topo da tela.'),
       item('O que você preenche fica salvo neste navegador.')),
     el('h2', { textContent: 'Fontes e créditos' }),
     el('ul', {},
@@ -308,29 +336,22 @@ function montarAjuda() {
     el('p', { textContent: 'As grades e as definições foram criadas para este projeto.' }),
     el('h2', { textContent: 'Dicas e respostas' }),
     el('p', { textContent: 'Ficam fechadas para não estragar o jogo. Abra só a página que quiser conferir.' }),
-    secao('Dicas por página', ...paginas.map((p, i) => el('details', {}, el('summary', { textContent: `Página ${i + 1}: ${p.titulo}` }),
-      el('dl', { className: 'dicas' }, ...p.palavras.filter(w => w.h).flatMap(w => [el('dt', { textContent: `${w.q} (${w.w.length} letras)` }), el('dd', { textContent: w.h })]))))),
-    secao('Respostas (contém todas as soluções)', ...paginas.map((p, i) => {
-      const mini = el('div', { className: 'mini' }); mini.style.setProperty('--colunas', COLS); mini.setAttribute('aria-hidden', 'true');
-      for (let k = 0; k < TOTAL; k++) mini.append(el('span', { className: p.sol[k] ? '' : 'n', textContent: p.sol[k] || '' }));
-      const lista = el('ul', {}, ...p.palavras.map(w => {
-        const li = item(el('strong', { textContent: w.p }), ': ' + w.q);
-        if (w.f) li.append(' ', link('https://pt.wikipedia.org/wiki/' + encodeURIComponent(w.f), 'Wikipédia'));
-        return li;
-      }));
-      return el('details', {}, el('summary', { textContent: `Página ${i + 1}: ${p.titulo}` }), el('div', { className: 'gabarito' }, mini, lista));
-    })));
+    secao('Dicas', ...porNivel(dicasDe)),
+    secao('Respostas (contém todas as soluções)', ...porNivel(gabarito)));
 }
 montarAjuda();
 
 // ---------- navegação ----------
 function rota() {
-  const h = location.hash.slice(1), ajuda = h === 'ajuda', i = Math.min(paginas.length, Math.max(1, parseInt(h, 10) || ler('ultima', 1))) - 1;
+  const h = location.hash.slice(1), ajuda = h === 'ajuda', m = h.match(/^(\d+)-(\d+)$/), ultima = ler('ultima', null) || {};
+  const limitar = (x, max) => Math.min(max, Math.max(1, x || 1)) - 1;
+  const v = limitar(m ? +m[1] : ultima.nivel, NIVEIS.length), i = limitar(m ? +m[2] : ultima.pagina, NIVEIS[v].paginas.length);
+  if (!abas.length || v !== nivel) abrirNivel(v);
   $('jogo').hidden = ajuda; $('ajuda').hidden = !ajuda;
-  abas.forEach((a, j) => { if (j === (ajuda ? paginas.length : i)) { a.setAttribute('aria-current', 'page'); } else a.removeAttribute('aria-current'); });
+  abas.forEach((a, j) => { if (!ajuda && j === i) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
   scrollTo(0, 0);
-  if (!ajuda) { guardar('ultima', i + 1); montar(i); }
-  document.title = ajuda ? 'Ajuda e respostas · Cruzadinha' : `${paginas[i].titulo} · Cruzadinha`;
+  if (!ajuda) { guardar('ultima', { nivel: v + 1, pagina: i + 1 }); montar(i); }
+  document.title = ajuda ? 'Ajuda e respostas · Cruzadinha' : `${paginas[i].titulo}, nível ${NIVEIS[v].nome.toLowerCase()} · Cruzadinha`;
 }
 addEventListener('hashchange', rota);
 rota();
