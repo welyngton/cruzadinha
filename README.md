@@ -2,7 +2,7 @@
 
 Dez páginas de palavras cruzadas diretas, de nível fácil, para jogar no navegador: https://welyngton.github.io/cruzadinha/
 
-Os temas vão de história a cultura pop, com termos em inglês, espanhol, francês, tupi e português de Portugal. Cada página tem dicas, e a página **Ajuda** traz as respostas e os créditos.
+Os temas vão de história a cultura pop, com termos em inglês, espanhol, francês, tupi e português de Portugal. As dicas ficam recolhidas em **Travou?**, abaixo da grade. A página **Ajuda e créditos** traz as fontes e, em seções fechadas, as dicas e respostas.
 
 ## Arquivos
 

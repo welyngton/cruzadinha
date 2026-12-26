@@ -96,10 +96,7 @@ function montar(i) {
   for (const k in pg.porDef) for (const p of pg.porDef[k]) casas[p.casas[0]].append(fio(p, pg.porDef[k]));
   for (const k in pg.sol) pintar(+k);
 
-  const comDica = pg.palavras.filter(p => p.h);
-  $('dicas').open = false;
-  $('dicas').querySelector('summary').textContent = `Dicas desta página (${comDica.length})`;
-  $('dicas').querySelector('dl').replaceChildren(...comDica.flatMap(p => [el('dt', { textContent: `${p.q} (${p.w.length} letras)` }), el('dd', { textContent: p.h })]));
+  $('travou').open = false;
   medir();
   selecionar(pg.palavras.find(p => p.casas.some(k => !est.letras[k])) || pg.palavras[0]);
   if (completo(n)) festejar();
@@ -288,6 +285,7 @@ document.fonts?.ready.then(medir);
 function montarAjuda() {
   const link = (href, texto) => el('a', { href, textContent: texto });
   const item = (...f) => el('li', {}, ...f);
+  const secao = (titulo, ...f) => el('details', {}, el('summary', { textContent: titulo }), el('div', { className: 'corpo' }, ...f));
   $('ajuda').append(
     el('h1', { textContent: 'Ajuda e respostas' }),
     el('h2', { textContent: 'Como jogar' }),
@@ -296,12 +294,23 @@ function montarAjuda() {
       item('Toque em uma definição ou em uma casa branca e escreva. Toque de novo na mesma casa para trocar entre horizontal e vertical.'),
       item('As respostas vão sem acento e sem cedilha: “ação” vira ACAO.'),
       item('O sinal (?) marca a palavra que falta na frase.'),
-      item('Travou? Use Dica, Revelar letra ou a lista de dicas de cada página. Se a letra da grade estiver pequena, use Ampliar grade.'),
+      item('Travou? Abaixo da grade há uma opção com esse nome, com a dica da palavra e a revelação de uma letra.'),
+      item('Se a letra da grade estiver pequena, use Ampliar grade.'),
       item('No computador: setas para andar, espaço para trocar a direção, Enter para a próxima definição.'),
       item('O que você preenche fica salvo neste navegador.')),
-    el('h2', { textContent: 'Respostas' }),
-    el('p', { textContent: 'Abra só a página que quiser conferir.' }),
-    ...paginas.map((p, i) => {
+    el('h2', { textContent: 'Fontes e créditos' }),
+    el('ul', {},
+      item(link('https://4u.ia.br/app/cruzadas/', 'Cruzô, da 4U'), ': inspiração para o jogo no navegador, com teclado na tela e temas claro e escuro.'),
+      item(link('https://github.com/AlfredoFilho/Palavras_PT-BR', 'Palavras_PT-BR, de Alfredo Filho'), ': lista usada para conferir a grafia das palavras em português.'),
+      item(link('https://pt.wikipedia.org/', 'Wikipédia, a enciclopédia livre'), ': conferência de fatos e de vocabulário em tupi e em português de Portugal. Textos sob licença CC BY-SA. Os artigos consultados estão ligados às respostas.'),
+      item(link('https://pt.wiktionary.org/', 'Wikcionário'), ': conferência dos termos em inglês, espanhol, francês, tupi e português de Portugal. Textos sob licença CC BY-SA.'),
+      item('Letra: ', link('https://fonts.google.com/specimen/Archivo+Narrow', 'Archivo Narrow'), ', da Omnibus-Type, sob a licença SIL Open Font.')),
+    el('p', { textContent: 'As grades e as definições foram criadas para este projeto.' }),
+    el('h2', { textContent: 'Dicas e respostas' }),
+    el('p', { textContent: 'Ficam fechadas para não estragar o jogo. Abra só a página que quiser conferir.' }),
+    secao('Dicas por página', ...paginas.map((p, i) => el('details', {}, el('summary', { textContent: `Página ${i + 1}: ${p.titulo}` }),
+      el('dl', { className: 'dicas' }, ...p.palavras.filter(w => w.h).flatMap(w => [el('dt', { textContent: `${w.q} (${w.w.length} letras)` }), el('dd', { textContent: w.h })]))))),
+    secao('Respostas (contém todas as soluções)', ...paginas.map((p, i) => {
       const mini = el('div', { className: 'mini' }); mini.style.setProperty('--colunas', COLS); mini.setAttribute('aria-hidden', 'true');
       for (let k = 0; k < TOTAL; k++) mini.append(el('span', { className: p.sol[k] ? '' : 'n', textContent: p.sol[k] || '' }));
       const lista = el('ul', {}, ...p.palavras.map(w => {
@@ -310,15 +319,7 @@ function montarAjuda() {
         return li;
       }));
       return el('details', {}, el('summary', { textContent: `Página ${i + 1}: ${p.titulo}` }), el('div', { className: 'gabarito' }, mini, lista));
-    }),
-    el('h2', { textContent: 'Fontes e créditos' }),
-    el('ul', {},
-      item(link('https://4u.ia.br/app/cruzadas/', 'Cruzô, da 4U'), ': inspiração para o jogo no navegador, com teclado na tela e temas claro e escuro.'),
-      item(link('https://github.com/AlfredoFilho/Palavras_PT-BR', 'Palavras_PT-BR, de Alfredo Filho'), ': lista usada para conferir a grafia das palavras em português.'),
-      item(link('https://pt.wikipedia.org/', 'Wikipédia, a enciclopédia livre'), ': conferência de fatos e de vocabulário em tupi e em português de Portugal. Textos sob licença CC BY-SA. Os artigos consultados estão ligados às respostas.'),
-      item(link('https://pt.wiktionary.org/', 'Wikcionário'), ': conferência dos termos em inglês, espanhol, francês, tupi e português de Portugal. Textos sob licença CC BY-SA.'),
-      item('Letra: ', link('https://fonts.google.com/specimen/Archivo+Narrow', 'Archivo Narrow'), ', da Omnibus-Type, sob a licença SIL Open Font.')),
-    el('p', { textContent: 'As grades e as definições foram criadas para este projeto.' }));
+    })));
 }
 montarAjuda();
 
