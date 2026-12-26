@@ -12,7 +12,6 @@
 <body>
 <header class="topo">
   <a class="marca" href="#1">Cruzadinha</a>
-  <a id="irajuda" class="botao" href="#ajuda">Ajuda</a>
   <button id="tema" class="botao" type="button">Modo escuro</button>
   <nav id="abas" aria-label="Páginas"></nav>
 </header>
@@ -31,7 +30,6 @@
         <p id="def"></p>
         <p id="info"></p>
       </div>
-      <button id="dica" class="botao forte" type="button">Dica</button>
       <button id="prox" class="seta" type="button" aria-label="Próxima definição">›</button>
     </div>
     <div id="teclado" class="teclado" aria-label="Teclado"></div>
@@ -41,11 +39,17 @@
     <p id="aviso" class="aviso" role="status"></p>
     <div class="acoes">
       <button id="verificar" class="botao" type="button">Verificar</button>
-      <button id="revelar" class="botao" type="button">Revelar letra</button>
       <button id="ampliar" class="botao" type="button" aria-pressed="false">Ampliar grade</button>
       <button id="limpar" class="botao" type="button">Limpar página</button>
     </div>
-    <details id="dicas" class="dicas"><summary></summary><dl></dl></details>
+    <details id="travou" class="travou">
+      <summary>Travou?</summary>
+      <div class="acoes">
+        <button id="dica" class="botao" type="button">Dica da palavra</button>
+        <button id="revelar" class="botao" type="button">Revelar letra</button>
+      </div>
+    </details>
+    <a id="irajuda" class="discreto" href="#ajuda">Ajuda e créditos</a>
   </aside>
 </div>
 
